@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08783d"><link rel="canonical" href="https://willynzk.github.io/obsidian-skills/"><meta property="og:type" content="website"><meta property="og:title" content="Obsidian Skills — 64 skills testadas para IA"><meta property="og:description" content="Skills que conferem vídeo, site, roteiro e oferta antes de postar. Pacotes a partir de R$ 19,90 na Kiwify."><meta property="og:url" content="https://willynzk.github.io/obsidian-skills/"><meta property="og:image" content="https://willynzk.github.io/obsidian-skills/assets/obsidian.jpg"><link rel="icon" href="assets/obsidian.jpg"><link rel="preload" as="image" href="assets/obsidian.jpg" fetchpriority="high">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f5ef"><script>(function(){try{var q=new URLSearchParams(location.search).get("theme");var t=(q==="dark"||q==="light")?q:localStorage.getItem("obsidian-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}})();</script><link rel="canonical" href="https://willynzk.github.io/obsidian-skills/"><meta property="og:type" content="website"><meta property="og:title" content="Obsidian Skills — 64 skills testadas para IA"><meta property="og:description" content="Skills que conferem vídeo, site, roteiro e oferta antes de postar. Pacotes a partir de R$ 19,90 na Kiwify."><meta property="og:url" content="https://willynzk.github.io/obsidian-skills/"><meta property="og:image" content="https://willynzk.github.io/obsidian-skills/assets/obsidian.jpg"><link rel="icon" href="assets/obsidian.jpg"><link rel="preload" as="image" href="assets/obsidian.jpg" fetchpriority="high">
 <title>Obsidian Skills — 64 skills testadas para IA</title><meta name="description" content="64 skills testadas para vídeo, site, roteiro, áudio, vendas, automação e qualidade. Pacotes a partir de R$ 19,90, checkout seguro na Kiwify.">
 <style>
 @font-face{font-family:Manrope;src:url(assets/Manrope.ttf);font-weight:100 900;font-display:swap}
@@ -35,8 +35,48 @@ footer{background:#17231b;color:#c7d2c9;padding:38px 0}footer a{color:#65e6a3}
 @media(max-width:480px){body{font-size:16px}h1{font-size:42px}.lead{font-size:19px}.stats{grid-template-columns:1fr 1fr;gap:10px}.stat{padding:14px}.stat b{font-size:26px}.card{padding:20px}.price{font-size:34px}header .wrap{min-height:64px}.brand{font-size:19px}nav .button{min-height:46px;padding:10px 14px}.hero{padding:32px 0 40px}section{padding:42px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:820px){nav a:not(.button){display:none}.wrap{width:calc(100% - 32px)}.hero{padding:40px 0}.hero-grid,.grid2,.grid3{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.actions .button{width:100%}.proof{padding:24px}.proof-grid{grid-template-columns:1fr}.arrow{transform:rotate(90deg);text-align:center}.skills{grid-template-columns:1fr}section{padding:48px 0}.final{padding:30px 22px}}
+
+/* v3 alignment + theme */
+:root{color-scheme:light;--bg:#f7f5ef;--surface:#fff;--text:#17231b;--muted:#526157;--border:#dedbd2;--accent:#08783d;--accent-soft:#e5f6ec;--header:#ffffff}
+html[data-theme="dark"]{color-scheme:dark;--bg:#0d1510;--surface:#16211a;--text:#f2f6f2;--muted:#b9c6bc;--border:#2b3b30;--accent:#65e6a3;--accent-soft:#173625;--header:#101a13}
+body{background:var(--bg);color:var(--text);transition:background .2s,color .2s}
+header{background:var(--header);border-color:var(--border);position:sticky;top:0;z-index:20}
+.brand{color:var(--text)}.brand span{color:var(--accent)}nav a{color:var(--muted)}
+.theme-toggle{min-width:112px;min-height:46px;padding:10px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:800 14px Manrope,system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.theme-toggle:focus-visible{outline:3px solid #65e6a3;outline-offset:3px}
+.lead,.trust,.section-lead,.card p,.skills span,.faq details p,.final p{color:var(--muted)}
+.stat,.card,details{background:var(--surface);border-color:var(--border)}
+section{border-color:var(--border)}details{border-color:var(--border)}.skills li{border-color:var(--border)}
+.button.secondary{background:var(--surface);color:var(--text)!important;border-color:var(--border)}
+.final{background:var(--accent-soft)}.badge{background:var(--accent-soft);color:var(--accent)}
+.eyebrow,h1 span,a,.stat b,.pack .count,summary b,.skills code{color:var(--accent)}
+.hero-img{width:min(500px,100%);height:auto;align-self:center;justify-self:center;margin-inline:auto}
+.wrap{width:min(1120px,calc(100% - 48px))}
+@media(max-width:820px){
+ .wrap{width:calc(100% - 40px)}
+ header .wrap{gap:12px}
+ nav{gap:10px}
+ nav a.button{display:none}
+ .theme-toggle{min-width:104px}
+ .hero{padding:36px 0 44px}
+ .hero-grid{gap:30px}
+ .hero-img{width:min(340px,88vw);aspect-ratio:1;border-radius:22px}
+ .actions{gap:12px;margin-top:26px}
+ .trust{display:grid;gap:8px;margin-top:20px}
+ .stats{margin-top:34px}
+ .stat{min-height:104px}
+}
+@media(max-width:480px){
+ .wrap{width:calc(100% - 36px)}
+ .brand{font-size:18px;white-space:nowrap}
+ .theme-toggle{min-width:96px;min-height:44px;padding:9px 12px;font-size:13px}
+ h1{font-size:40px}
+ .hero-img{width:min(300px,84vw)}
+ section{padding:44px 0}
+ .card{padding:22px}
+}
 </style></head><body>
-<header><div class="wrap"><a class="brand" href="#">Obsidian<span>_</span> Skills</a><nav><a href="#prova">Prova</a><a href="#pacotes">Pacotes</a><a href="#lista">Lista completa</a><a href="#faq">FAQ</a><a class="button" href="#pacotes">Ver preços</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="#">Obsidian<span>_</span> Skills</a><nav><a href="#prova">Prova</a><a href="#pacotes">Pacotes</a><a href="#lista">Lista completa</a><a href="#faq">FAQ</a><a class="button" href="#pacotes">Ver preços</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro ou escuro" aria-pressed="false"><span id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Escuro</span></button></nav></div></header>
 <main>
 <div class="hero"><div class="wrap"><div class="hero-grid"><div>
 <div class="eyebrow">64 skills testadas para IA e agentes</div>
@@ -105,4 +145,4 @@ footer{background:#17231b;color:#c7d2c9;padding:38px 0}footer a{color:#65e6a3}
 <section><div class="wrap"><div class="final"><h2>64 skills. Um padrão.</h2><p>Completo por R$ 49,90, com garantia de 7 dias.</p><a class="button" href="https://pay.kiwify.com.br/ahNhB4c" target="_blank" rel="noopener">Comprar Completo na Kiwify</a></div></div></section>
 </main>
 <footer><div class="wrap"><strong>Obsidian Skills</strong><br>Skills testadas, não prometidas. Pagamento e entrega pela Kiwify.<br><a href="https://github.com/willynzk/obsidian-skills" target="_blank" rel="noopener">Vitrine pública no GitHub</a></div></footer>
-</body></html>
+<script>(function(){var b=document.getElementById("themeToggle"),i=document.getElementById("themeIcon"),l=document.getElementById("themeLabel"),m=document.querySelector('meta[name="theme-color"]');function paint(){var d=document.documentElement.dataset.theme==="dark";i.textContent=d?"☀":"☾";l.textContent=d?"Claro":"Escuro";b.setAttribute("aria-pressed",String(d));if(m)m.content=d?"#0d1510":"#f7f5ef"}b.addEventListener("click",function(){var next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("obsidian-theme",next)}catch(e){}paint()});paint()})();</script></body></html>
