@@ -8,6 +8,8 @@
 
 `dev_` · tested, not promised · `> building_`
 
+**[Site oficial → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/)**
+
 [![skills](https://img.shields.io/badge/skills-64-4ade80?style=flat-square)](#as-64-skills)
 [![categorias](https://img.shields.io/badge/categorias-4-4ade80?style=flat-square)](#pacotes)
 [![atualização](https://img.shields.io/badge/premium-atualização_diária-4ade80?style=flat-square)](#pacotes)
