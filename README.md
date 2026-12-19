@@ -1,0 +1,147 @@
+<div align="center">
+
+<img src="assets/hero.png" alt="Obsidian Skills — 64 skills. Uma IA menos burra." width="100%">
+
+# Obsidian Skills
+
+**Skills testadas para agentes de IA. Não prometidas — medidas.**
+
+`dev_` · tested, not promised · `> building_`
+
+[![skills](https://img.shields.io/badge/skills-64-4ade80?style=flat-square)](#as-64-skills)
+[![categorias](https://img.shields.io/badge/categorias-4-4ade80?style=flat-square)](#pacotes)
+[![atualização](https://img.shields.io/badge/premium-atualização_diária-4ade80?style=flat-square)](#pacotes)
+[![prova](https://img.shields.io/badge/prova-número_medido-4ade80?style=flat-square)](#prova-de-verdade)
+
+</div>
+
+---
+
+## O problema
+
+Sua IA entrega o vídeo parado, a fonte feia, o roteiro sem sentido, o site que
+não vende — e diz que está pronto.
+
+**Skill é o freio.** Cada skill Obsidian é um método com critério mensurável:
+ela reprova o erro antes de você postar, vender ou entregar para o cliente.
+
+## Prova de verdade
+
+Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a prova
+é o número medido no render real:
+
+<img src="assets/demo-noslide.png" alt="noslide_motionenergy_nzk — antes 4,44, depois 10,75" width="100%">
+
+| Métrica | Antes | Depois | Limite da skill |
+|---|---:|---:|---:|
+| Motion energy | 4,44 | **10,75** | ≥ 7,0 |
+| Frames parados | 24% | **9%** | ≤ 20% |
+| Maior trecho parado | 9,25s | **2,00s** | ≤ 4,0s |
+
+<img src="assets/demo-typography.png" alt="font_typography_nzk — fonte default vs fonte com personalidade" width="100%">
+
+## Um pacote. Quatro frentes.
+
+<img src="assets/categories.png" alt="18 vídeo/motion · 17 site/design · 15 roteiro/conteúdo · 14 áudio/vendas/automação" width="100%">
+
+## Skills em destaque
+
+| Skill | O que ela faz | Demo de 3 segundos |
+|---|---|---|
+| `noslide_motionenergy_nzk` | Movimento medido, slide reprovado | Sua IA fez um slide. A gente mede e reprova. |
+| `motion_design_nzk` | Movimento com antecipação, ritmo e saída | Mesma cena. Outro movimento. |
+| `script_master_nzk` | Roteiro que faz sentido e já nasce filmável | Roteiro sem sentido não passa da primeira frase. |
+| `font_typography_nzk` | Tipografia com personalidade | Fonte feia mata a peça antes do play. |
+| `quality_4k_nzk` | Máximo de qualidade sem estragar | Qualidade máxima sem inventar detalhe. |
+| `site_conversion_nzk` | Página curta que vende sem enrolar | Página curta, prova na tela, botão único. |
+| `cover_thumbnail_nzk` | Capa e título que vendem o clique | Capa que para o dedo em 320 pixels. |
+| `comment_funnel_nzk` | Comenta-palavra conferido antes de postar | Comenta a palavra, recebe o ganho. Sem furo. |
+| `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
+| `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
+
+## As 64 skills
+
+<details>
+<summary><strong>Vídeo / Motion — 18</strong></summary>
+
+`animate_gsap_nzk` · `camera_parallax_nzk` · `change_cadence_nzk` ·
+`character_emotion_nzk` · `cut_beat_nzk` · `loop_seam_nzk` ·
+`mascot_3d_nzk` · `match_colorgrade_nzk` · `model_3d_nzk` ·
+`motion_design_nzk` · `nofreeze_render_nzk` · `noslide_motionenergy_nzk` ·
+`render_programmatic_nzk` · `smooth_cadence_nzk` · `sound_sfx_nzk` ·
+`template_render_nzk` · `video_remotion_nzk` · `word_kinetic_nzk`
+
+</details>
+
+<details>
+<summary><strong>Site / Design — 17</strong></summary>
+
+`access_accessibility_nzk` · `case_portfolio_nzk` · `chat_catalog_nzk` ·
+`checkout_trust_nzk` · `color_system_nzk` · `data_privacy_nzk` ·
+`easy_uiux_nzk` · `fast_performance_nzk` · `local_seo_nzk` ·
+`mobile_responsive_nzk` · `offer_copy_nzk` · `scroll_motion_nzk` ·
+`secret_terminal_nzk` · `site_conversion_nzk` · `source_analytics_nzk` ·
+`system_tokens_nzk` · `unique_frontend_nzk`
+
+</details>
+
+<details>
+<summary><strong>Roteiro / Conteúdo — 15</strong></summary>
+
+`art_algorithm_nzk` · `art_direction_nzk` · `body_anatomy_nzk` ·
+`comment_funnel_nzk` · `cover_thumbnail_nzk` · `find_metadata_nzk` ·
+`font_typography_nzk` · `hold_retention_nzk` · `photo_social_nzk` ·
+`poster_canvas_nzk` · `script_master_nzk` · `slide_deck_nzk` ·
+`story_continuity_nzk` · `style_atlas_nzk` · `swipe_carousel_nzk`
+
+</details>
+
+<details>
+<summary><strong>Áudio / Vendas / Automação / Qualidade — 14</strong></summary>
+
+`audit_license_nzk` · `caption_readability_nzk` · `ebook_pdf_nzk` ·
+`growth_marketing_nzk` · `guard_safezone_nzk` · `media_ledger_nzk` ·
+`music_ducking_nzk` · `price_package_nzk` · `proof_browser_nzk` ·
+`quality_4k_nzk` · `test_abtest_nzk` · `test_playwright_nzk` ·
+`voice_tts_nzk` · `volume_loudness_nzk`
+
+</details>
+
+## Como funciona
+
+1. Você recebe o pacote em ZIP, com README, instalação e licença.
+2. Cada skill entra no seu agente como método + critério de reprovação.
+3. A skill só conta se mudar uma decisão ou reprovar um erro real.
+   Skill que não muda nada é podada.
+
+## Pacotes
+
+Começa barato. Completa depois.
+
+| Pacote | Skills | Preço | |
+|---|---:|---:|---|
+| Vídeo / Motion | 18 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv) |
+| Site / Design | 17 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
+| Roteiro / Conteúdo | 15 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
+| Áudio / Vendas / Automação / Qualidade | 14 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
+| **Completo** | **64** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — atualização diária + pedido de recomendação de skill | 64+ | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+
+- Pagamento único. Atualizações por 12 meses nos pacotes; Premium atualiza todos os dias.
+- Garantia de 7 dias (14 dias no Premium).
+- O Completo cresce com skills novas e o preço pode subir.
+  Quem já comprou recebe upgrade com desconto.
+- Licença: uso próprio (Agência usa em clientes). Sem revenda nem redistribuição.
+
+## Honestidade
+
+- **0 depoimentos ainda.** Quando houver venda e resultado, entra aqui com prova.
+- Este repositório é a **vitrine**: demos, números e changelog públicos.
+  As skills completas ficam no pacote — não neste repo.
+- Atualizações e correções ficam registradas no [CHANGELOG](CHANGELOG.md).
+
+## Se isso te ajudou a enxergar o erro da sua IA
+
+Deixa uma ⭐. É o sinal que faz a próxima skill nascer.
+
+`> building_`
