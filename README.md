@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Obsidian Skills — 64 skills. Uma IA menos burra." width="100%">
+<img src="assets/hero.png" alt="Obsidian Skills — skills medidas. Uma IA menos burra." width="100%">
 
 # Obsidian Skills
 
@@ -10,7 +10,7 @@
 
 **[Site oficial → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/)**
 
-[![skills](https://img.shields.io/badge/skills-64-4ade80?style=flat-square)](#as-64-skills)
+[![skills](https://img.shields.io/badge/skills-medidas_QC-4ade80?style=flat-square)](#skills-do-pacote-atual)
 [![categorias](https://img.shields.io/badge/categorias-4-4ade80?style=flat-square)](#pacotes)
 [![atualização](https://img.shields.io/badge/premium-atualização_diária-4ade80?style=flat-square)](#pacotes)
 [![prova](https://img.shields.io/badge/prova-número_medido-4ade80?style=flat-square)](#prova-de-verdade)
@@ -28,7 +28,7 @@ não vende — e diz que está pronto.
 ela reprova o erro antes de você postar, vender ou entregar para o cliente.
 
 Não vendemos quantidade nem pasta de arquivos. Vendemos resultado conferido:
-64 skills medidas em pt-BR valem mais que 1.642 genéricas sem prova.
+Skills medidas em pt-BR valem mais que coleção genérica sem prova.
 
 ## Prova de verdade
 
@@ -64,7 +64,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 | `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
 | `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
 
-## As 64 skills
+## Skills do pacote atual
 
 <details>
 <summary><strong>Vídeo / Motion — 18</strong></summary>
@@ -129,8 +129,8 @@ Começa barato. Completa depois.
 | Site / Design | 17 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
 | Roteiro / Conteúdo | 15 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
 | Áudio / Vendas / Automação / Qualidade | 14 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
-| **Completo** | **64** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — atualização diária + pedido de recomendação de skill | 64+ | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| **Completo** | **todas** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — atualização diária + pedido de recomendação de skill | todas + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Atualizações por 12 meses nos pacotes; Premium atualiza todos os dias.
 - Garantia de 7 dias (14 dias no Premium).
@@ -173,7 +173,7 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 - `real_ugcperformance_nzk` — UGC realista sem clone: personagem fictício
   adulto, movimento real, voz sincronizada, produto fiel, rótulo oficial.
   Preparada em roteiro/QC; geração só com gerador liberado pelo dono.
-- Completo cresce 64 → 65+ e o preço sobe junto. Comprador antigo recebe
+- Completo cresce com skills novas e o preço sobe junto. Comprador antigo recebe
   upgrade com desconto.
 
 ## Honestidade

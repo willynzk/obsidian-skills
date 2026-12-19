@@ -5,7 +5,7 @@ pacotes recebem atualização por 12 meses.
 
 ## v1.0.0 — 2026-12-19
 
-- Lançamento: **64 skills** em 4 categorias
+- Lançamento: skills medidas em 4 categorias
   (18 vídeo/motion · 17 site/design · 15 roteiro/conteúdo ·
   14 áudio/vendas/automação/qualidade).
 - Pacotes por categoria, Completo e Completo Premium publicados.
