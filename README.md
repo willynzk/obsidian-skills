@@ -25,6 +25,9 @@ não vende — e diz que está pronto.
 **Skill é o freio.** Cada skill Obsidian é um método com critério mensurável:
 ela reprova o erro antes de você postar, vender ou entregar para o cliente.
 
+Não vendemos quantidade nem pasta de arquivos. Vendemos resultado conferido:
+64 skills medidas em pt-BR valem mais que 1.642 genéricas sem prova.
+
 ## Prova de verdade
 
 Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a prova
@@ -132,6 +135,44 @@ Começa barato. Completa depois.
 - O Completo cresce com skills novas e o preço pode subir.
   Quem já comprou recebe upgrade com desconto.
 - Licença: uso próprio (Agência usa em clientes). Sem revenda nem redistribuição.
+
+## Pacotes por profissão
+
+Quem não quer montar seleção skill por skill entra pelo trabalho:
+
+| Pacote | Para quem | Preço | |
+|---|---|---:|---|
+| Lojas Locais (20) | Loja/negócio local: página, oferta, social, conversa | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/Q4VPTcU) |
+| Criador Shorts (22) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
+| Dev Agente (24) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
+| Vendedor Afiliado (18) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
+| Licença Agência (Completo) | Usar em trabalhos de clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Kit Instalação Rápida | Extra de checkout para começar sem travar | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
+
+## Escada de confiança
+
+Não peça tudo para a IA no primeiro dia. Comece com pedido pequeno, confira
+com número, delegue a rotina e só então entregue o problema inteiro. A skill
+é o degrau que evita a falha na tarefa difícil.
+
+## Checklist antes de postar (configuração honesta)
+
+- [ ] Sugestões de contas relacionadas ativadas no perfil
+- [ ] Incorporação de site permitida onde fizer sentido
+- [ ] Envio em maior qualidade ativado
+- [ ] Rótulo oficial de IA aplicado quando o conteúdo for realista
+- [ ] Comenta-palavra com ganho real registrado antes de postar
+- [ ] Nada de palavra-chave escondida fora da tela — isso é spam, não estratégia
+
+## Próxima versão preparada
+
+- `shield_loginsecurity_nzk` — login que não abre sem senha: entrada é dado,
+  nunca comando; consulta parametrizada, erro genérico, limite de tentativas.
+- `real_ugcperformance_nzk` — UGC realista sem clone: personagem fictício
+  adulto, movimento real, voz sincronizada, produto fiel, rótulo oficial.
+  Preparada em roteiro/QC; geração só com gerador liberado pelo dono.
+- Completo cresce 64 → 65+ e o preço sobe junto. Comprador antigo recebe
+  upgrade com desconto.
 
 ## Honestidade
 
