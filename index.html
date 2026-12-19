@@ -75,7 +75,17 @@ section{border-color:var(--border)}details{border-color:var(--border)}.skills li
  section{padding:44px 0}
  .card{padding:22px}
 }
-</style></head><body>
+</style><!-- Substituir 40780411651604210 pelo dataset_id criado no Events Manager -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','40780411651604210');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Obsidian Skills',content_category:'skills',content_type:'product_group',currency:'BRL'});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="pay.kiwify.com.br"]');if(!a||typeof fbq!=='function')return;var card=a.closest('article,section,div');var title=card&&card.querySelector('h3,h2')?card.querySelector('h3,h2').textContent.trim():'Obsidian Skills';fbq('track','InitiateCheckout',{content_name:title,content_category:'skills',content_type:'product',currency:'BRL'});},true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=40780411651604210&ev=PageView&noscript=1"/></noscript>
+
+</head><body>
 <header><div class="wrap"><a class="brand" href="#">Obsidian<span>_</span> Skills</a><nav><a href="#prova">Prova</a><a href="#pacotes">Pacotes</a><a href="#lista">Lista completa</a><a href="#faq">FAQ</a><a class="button" href="#pacotes">Ver preços</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro ou escuro" aria-pressed="false"><span id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Escuro</span></button></nav></div></header>
 <main>
 <div class="hero"><div class="wrap"><div class="hero-grid"><div>
