@@ -64,7 +64,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 | `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
 | `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
 
-## Skills do pacote atual
+## Skills do pacote atual — 64 agora
 
 <details>
 <summary><strong>Vídeo / Motion — 18</strong></summary>
@@ -129,13 +129,15 @@ Começa barato. Completa depois.
 | Site / Design | 17 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
 | Roteiro / Conteúdo | 15 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
 | Áudio / Vendas / Automação / Qualidade | 14 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
-| **Completo** | **todas** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — atualização diária + pedido de recomendação de skill | todas + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| **Completo** | **64 agora + atualização** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — atualização diária + pedido de recomendação de skill | 64 agora + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Atualizações por 12 meses nos pacotes; Premium atualiza todos os dias.
 - Garantia de 7 dias (14 dias no Premium).
-- O Completo cresce com skills novas e o preço pode subir.
-  Quem já comprou recebe upgrade com desconto.
+- Você leva as 64 skills atuais agora. Conforme novas skills aprovadas
+  forem entrando, quem já comprou recebe pacote de atualização com as
+  restantes durante os 12 meses de atualizações, sem prazo fixo para cada
+  skill. O preço para novos compradores pode subir.
 - Licença: uso próprio (Agência usa em clientes). Sem revenda nem redistribuição.
 
 ## Pacotes por profissão
@@ -148,7 +150,7 @@ Quem não quer montar seleção skill por skill entra pelo trabalho:
 | Criador Shorts (22) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
 | Dev Agente (24) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
 | Vendedor Afiliado (18) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | Usar em trabalhos de clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Licença Agência (Completo) | 64 skills agora + atualização; usar em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
 | Kit Instalação Rápida | Extra de checkout para começar sem travar | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
 
 ## Escada de confiança
@@ -173,8 +175,9 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 - `real_ugcperformance_nzk` — UGC realista sem clone: personagem fictício
   adulto, movimento real, voz sincronizada, produto fiel, rótulo oficial.
   Preparada em roteiro/QC; geração só com gerador liberado pelo dono.
-- Completo cresce com skills novas e o preço sobe junto. Comprador antigo recebe
-  upgrade com desconto.
+- Comprador leva 64 skills agora e recebe pacote de atualização com as
+  novas que entrarem durante o período de atualizações, sem prazo fixo para
+  cada skill. Preço para novos compradores pode subir.
 
 ## Honestidade
 
