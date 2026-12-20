@@ -4,6 +4,19 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-20 — Operação/Escritório, lote de atualização e Completo
+
+- Novo pacote **Operação / Escritório**: 12 skills nesta versão, R$ 29,90,
+  licença para o próprio negócio, lote mensal por 12 meses, garantia de
+  7 dias. Não inclui as outras categorias.
+- **Completo agora R$ 59,90** para novos compradores, incluindo
+  Operação/Escritório. Premium e Licença Agência também já têm
+  Operação/Escritório na área de membros.
+- **Lote de atualização de 20/12/2026 publicado** na área de membros da
+  Kiwify: 28 skills no Premium, Completo e Agência; recorte em cada
+  categoria e profissão. Pacote padrão segue com lote mensal por
+  12 meses; Premium, atualização diária por 12 meses, primeiro.
+
 ## 2026-12-20 — clareza da oferta
 
 - Licença explícita: Completo e pacotes comuns são para o próprio negócio;
@@ -13,8 +26,8 @@ primeiro, com renovação com desconto.
   pacotes novos; renovação com desconto.
 - Contagem passa a ser dita como "64 skills nesta versão" (a do ZIP atual).
 - Pacotes por profissão mostram contagem e aviso de sobreposição entre
-  recortes; Dev Agente (24) é curadoria focada e o Completo tem 64 nesta
-  versão pelo mesmo preço.
+  recortes; Dev Agente é curadoria focada e o Completo leva todas as
+  categorias.
 - Headline pública com frase mais leve; FAQ esclarece que não precisa programar
   (script pronto); Kit Instalação não inclui skills.
 
