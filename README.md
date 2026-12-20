@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Obsidian Skills — skills medidas. Uma IA menos burra." width="100%">
+<img src="assets/hero.png" alt="Obsidian Skills — skills medidas. Sua IA errando menos." width="100%">
 
 # Obsidian Skills
 
@@ -64,7 +64,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 | `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
 | `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
 
-## Skills do pacote atual — 64 agora
+## Skills do pacote atual — 64 nesta versão
 
 <details>
 <summary><strong>Vídeo / Motion — 18</strong></summary>
@@ -115,6 +115,8 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 ## Como funciona
 
 1. Você recebe o pacote em ZIP na área de membros da Kiwify, no produto comprado, com README, instalação e licença.
+   Não precisa programar: algumas conferências rodam script pronto
+   (você só executa, sem escrever código) e o Kit Instalação ajuda a configurar.
 2. Cada skill entra no seu agente como método + critério de reprovação.
 3. A skill só conta se mudar uma decisão ou reprovar um erro real.
    Skill que não muda nada é podada.
@@ -129,20 +131,25 @@ Começa barato. Completa depois.
 | Site / Design | 17 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
 | Roteiro / Conteúdo | 15 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
 | Áudio / Vendas / Automação / Qualidade | 14 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
-| **Completo** | **64 agora + atualização** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — atualização diária + pedido de recomendação de skill | 64 agora + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| **Completo** — uso no próprio negócio | **64 nesta versão + lote mensal por 12 meses** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — 12 meses de atualização diária + pedido de recomendação de skill | 64 nesta versão + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
-- Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium recebe atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos.
+- Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
-- Você leva as skills atuais agora. As novas skills aprovadas entram como
+- Você leva as 64 skills desta versão agora. As novas skills aprovadas entram como
   novo arquivo na área de membros da Kiwify, no mesmo produto comprado, sem
   precisar comprar de novo: lote mensal por 12 meses no padrão e atualização
-  diária no Premium. O preço para novos compradores pode subir.
-- Licença: uso próprio (Agência usa em clientes). Sem revenda nem redistribuição.
+  diária por 12 meses no Premium. O preço para novos compradores pode subir.
+- Licença: Completo e pacotes comuns são para uso no seu próprio negócio.
+  Licença Agência cobre a sua equipe usando em trabalho para clientes.
+  Sem revenda nem redistribuição das skills nos dois casos.
 
 ## Pacotes por profissão
 
-Quem não quer montar seleção skill por skill entra pelo trabalho:
+Quem não quer montar seleção skill por skill entra pelo trabalho.
+As contagens abaixo são desta versão. Atenção: os recortes por profissão
+se sobrepõem — confira a lista antes de comprar dois deles, para não pagar
+duas vezes por skills repetidas.
 
 | Pacote | Para quem | Preço | |
 |---|---|---:|---|
@@ -150,8 +157,12 @@ Quem não quer montar seleção skill por skill entra pelo trabalho:
 | Criador Shorts (22) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
 | Dev Agente (24) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
 | Vendedor Afiliado (18) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | 64 skills agora + atualização; usar em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
-| Kit Instalação Rápida | Extra de checkout para começar sem travar | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
+| Licença Agência (Completo) | 64 skills nesta versão + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
+
+Transparência sobre o Dev Agente: são 24 skills nesta versão, curadoria
+focada em agentes de IA. O Completo tem 64 skills nesta versão pelo mesmo
+preço; o Dev Agente é o recorte enxuto para quem só quer esse foco.
 
 ## Escada de confiança
 
@@ -175,9 +186,9 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 - `real_ugcperformance_nzk` — UGC realista sem clone: personagem fictício
   adulto, movimento real, voz sincronizada, produto fiel, rótulo oficial.
   Preparada em roteiro/QC; geração só com gerador liberado pelo dono.
-- Comprador leva as skills atuais agora e recebe as novas aprovadas na área
+- Comprador leva as 64 skills desta versão agora e recebe as novas aprovadas na área
   de membros da Kiwify, no mesmo produto: lote mensal por 12 meses no padrão
-  e atualização diária, primeiro, no Premium. Preço para novos compradores
+  e atualização diária por 12 meses, primeiro, no Premium. Preço para novos compradores
   pode subir.
 
 ## Honestidade
