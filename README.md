@@ -176,7 +176,7 @@ Começa barato. Completa depois.
 | Roteiro / Conteúdo | 15 nesta versão + 4 do lote 20/12 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
 | Áudio / Vendas / Automação / Qualidade | 14 nesta versão + 5 do lote 20/12 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
 | Operação / Escritório | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
-| Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar em breve](https://willynzk.github.io/obsidian-skills/#loja-ecommerce) |
+| Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
 | **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório e Loja/E-commerce | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 69,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
 | **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
