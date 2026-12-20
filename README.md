@@ -114,7 +114,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 
 ## Como funciona
 
-1. Você recebe o pacote em ZIP, com README, instalação e licença.
+1. Você recebe o pacote em ZIP na área de membros da Kiwify, no produto comprado, com README, instalação e licença.
 2. Cada skill entra no seu agente como método + critério de reprovação.
 3. A skill só conta se mudar uma decisão ou reprovar um erro real.
    Skill que não muda nada é podada.
@@ -132,12 +132,12 @@ Começa barato. Completa depois.
 | **Completo** | **64 agora + atualização** | **R$ 49,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
 | **Completo Premium** — atualização diária + pedido de recomendação de skill | 64 agora + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
-- Pagamento único. Atualizações por 12 meses nos pacotes; Premium atualiza todos os dias.
+- Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium recebe atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos.
 - Garantia de 7 dias (14 dias no Premium).
-- Você leva as 64 skills atuais agora. Conforme novas skills aprovadas
-  forem entrando, quem já comprou recebe pacote de atualização com as
-  restantes durante os 12 meses de atualizações, sem prazo fixo para cada
-  skill. O preço para novos compradores pode subir.
+- Você leva as skills atuais agora. As novas skills aprovadas entram como
+  novo arquivo na área de membros da Kiwify, no mesmo produto comprado, sem
+  precisar comprar de novo: lote mensal por 12 meses no padrão e atualização
+  diária no Premium. O preço para novos compradores pode subir.
 - Licença: uso próprio (Agência usa em clientes). Sem revenda nem redistribuição.
 
 ## Pacotes por profissão
@@ -175,9 +175,10 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 - `real_ugcperformance_nzk` — UGC realista sem clone: personagem fictício
   adulto, movimento real, voz sincronizada, produto fiel, rótulo oficial.
   Preparada em roteiro/QC; geração só com gerador liberado pelo dono.
-- Comprador leva 64 skills agora e recebe pacote de atualização com as
-  novas que entrarem durante o período de atualizações, sem prazo fixo para
-  cada skill. Preço para novos compradores pode subir.
+- Comprador leva as skills atuais agora e recebe as novas aprovadas na área
+  de membros da Kiwify, no mesmo produto: lote mensal por 12 meses no padrão
+  e atualização diária, primeiro, no Premium. Preço para novos compradores
+  pode subir.
 
 ## Honestidade
 
