@@ -8,7 +8,9 @@
 
 `dev_` · tested, not promised · `> building_`
 
-**[Site oficial → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/)**
+**[Site oficial PT → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/?lang=pt)** · **[Official site EN](https://willynzk.github.io/obsidian-skills/?lang=en)**
+
+Obsidian Skills by willynzk — measured, QC-checked skills for AI agents. The site is bilingual (PT/EN); packages and prices are the same in both languages.
 
 [![skills](https://img.shields.io/badge/skills-medidas_QC-4ade80?style=flat-square)](#skills-do-pacote-atual)
 [![categorias](https://img.shields.io/badge/categorias-6-4ade80?style=flat-square)](#pacotes)

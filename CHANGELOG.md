@@ -4,6 +4,15 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-20 — site bilíngue PT/EN / bilingual PT/EN site
+
+- Site com botão PT/EN e versão inglesa completa de textos, pacotes,
+  lista de skills e FAQ. Preços e links Kiwify iguais nas duas línguas;
+  nenhum preço mudou. Identidade pública: Obsidian Skills / willynzk.
+- Bilingual site with a PT/EN switch and a full English version of the
+  copy, packages, skill list and FAQ. Same prices and Kiwify links in
+  both languages; no price changed.
+
 ## 2026-12-20 — Loja/E-commerce e Completo
 
 - Novo pacote **Loja / E-commerce**: 12 skills nesta versão, R$ 29,90,
