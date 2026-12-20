@@ -4,6 +4,19 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-20 — Loja/E-commerce e Completo
+
+- Novo pacote **Loja / E-commerce**: 12 skills nesta versão, R$ 29,90,
+  licença para o próprio negócio, lote mensal por 12 meses, garantia de
+  7 dias. Anúncio, margem, preço, estoque, frete, devolução, avaliação,
+  cupom, carrinho, foto, busca e envio conferidos com número. Limite
+  honesto: confere os dados declarados da loja; não busca preço, taxa
+  ou estoque ao vivo. Não inclui as outras categorias.
+- **Completo agora R$ 69,90** para novos compradores, incluindo
+  Operação/Escritório e Loja/E-commerce. Quem já tinha o Completo faz
+  o upgrade para incluir Loja/E-commerce por **R$ 9,90**. Premium e
+  Licença Agência também já têm Loja/E-commerce na área de membros.
+
 ## 2026-12-20 — correção completa das skills desta versão
 
 - Todas as skills desta versão (base, Operação/Escritório e lote de

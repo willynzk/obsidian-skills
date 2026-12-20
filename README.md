@@ -11,7 +11,7 @@
 **[Site oficial → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/)**
 
 [![skills](https://img.shields.io/badge/skills-medidas_QC-4ade80?style=flat-square)](#skills-do-pacote-atual)
-[![categorias](https://img.shields.io/badge/categorias-5-4ade80?style=flat-square)](#pacotes)
+[![categorias](https://img.shields.io/badge/categorias-6-4ade80?style=flat-square)](#pacotes)
 [![atualização](https://img.shields.io/badge/premium-atualização_diária-4ade80?style=flat-square)](#pacotes)
 [![prova](https://img.shields.io/badge/prova-número_medido-4ade80?style=flat-square)](#prova-de-verdade)
 
@@ -45,9 +45,9 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 
 <img src="assets/demo-typography.png" alt="font_typography_nzk — fonte default vs fonte com personalidade" width="100%">
 
-## Um pacote. Cinco frentes.
+## Um pacote. Seis frentes.
 
-<img src="assets/categories.png" alt="Vídeo/motion · site/design · roteiro/conteúdo · áudio/vendas/automação · operação/escritório" width="100%">
+<img src="assets/categories.png" alt="Vídeo/motion · site/design · roteiro/conteúdo · áudio/vendas/automação · operação/escritório · loja/e-commerce" width="100%">
 
 ## Skills em destaque
 
@@ -128,6 +128,22 @@ e na Licença Agência.
 </details>
 
 <details>
+<summary><strong>Loja / E-commerce — 12 nesta versão</strong></summary>
+
+`sell_listing_nzk` · `margin_profit_nzk` · `price_competitor_nzk` ·
+`stock_reorder_nzk` · `ship_freight_nzk` · `return_refund_nzk` ·
+`review_trust_nzk` · `coupon_discount_nzk` · `cart_abandon_nzk` ·
+`photo_product_nzk` · `search_keyword_nzk` · `order_fulfillment_nzk`
+
+Anúncio, margem, preço, estoque, frete, devolução, avaliação, cupom,
+carrinho, foto, busca e envio conferidos com número antes de perder
+dinheiro. Vendido separado (R$ 29,90) e incluído no Completo, no Premium
+e na Licença Agência. Limite honesto: as conferências usam os dados
+declarados da loja; não buscam preço, taxa ou estoque ao vivo.
+
+</details>
+
+<details>
 <summary><strong>Lote de atualização 2026-12-20 — 28 skills, já publicado</strong></summary>
 
 `axis_continuity_nzk` · `buttery_easing_nzk` · `cast_voiceprofiles_nzk` · `cinema_shutter_nzk` · `darkvoice_narration_nzk` · `demo_herovideo_nzk` · `momentum_overlap_nzk` · `organic_arcs_nzk` · `proof_honest_nzk` · `seo_indexable_nzk` · `sharp_focus_nzk` · `shield_loginsecurity_nzk` · `solid_silhouette_nzk` · `stable_flicker_nzk` · `steady_stabilizer_nzk` · `sync_lipsync_nzk` · `proof_codereview_nzk` · `notemplate_designer_nzk` · `windup_anticipation_nzk` · `alive_secondary_nzk` · `bouncy_squashstretch_nzk` · `lock_approval_nzk` · `bold_exaggeration_nzk` · `true_photoqc_nzk` · `keypose_breakdown_nzk` · `fresh_series_nzk` · `solid_volume_nzk` · `real_ugcperformance_nzk`
@@ -160,16 +176,17 @@ Começa barato. Completa depois.
 | Roteiro / Conteúdo | 15 nesta versão + 4 do lote 20/12 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
 | Áudio / Vendas / Automação / Qualidade | 14 nesta versão + 5 do lote 20/12 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
 | Operação / Escritório | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório | **base 64 nesta versão + Operação 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar em breve](https://willynzk.github.io/obsidian-skills/#loja-ecommerce) |
+| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório e Loja/E-commerce | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 69,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
-- Você leva a base de 64 skills desta versão agora; o lote de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões) e o Operação/Escritório já está lá para Completo, Premium e Agência. As próximas skills aprovadas entram como
+- Você leva a base de 64 skills desta versão agora; o lote de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões) e Operação/Escritório e Loja/E-commerce já estão lá para Completo, Premium e Agência. Quem já tinha o Completo faz o upgrade para incluir Loja/E-commerce por R$ 9,90; o Completo custa R$ 69,90 para novos compradores. As próximas skills aprovadas entram como
   novo arquivo na área de membros da Kiwify, no mesmo produto comprado, sem
   precisar comprar de novo: lote mensal por 12 meses no padrão e atualização
   diária por 12 meses no Premium. O preço para novos compradores pode subir.
-- Licença: Completo e pacotes comuns (incluindo Operação/Escritório) são para uso no seu próprio negócio.
+- Licença: Completo e pacotes comuns (incluindo Operação/Escritório e Loja/E-commerce) são para uso no seu próprio negócio.
   Licença Agência cobre a sua equipe usando em trabalho para clientes.
   Sem revenda nem redistribuição das skills nos dois casos.
 
@@ -186,12 +203,12 @@ duas vezes por skills repetidas.
 | Criador Shorts (22 + 20 do lote 20/12) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
 | Dev Agente (24 + 7 do lote 20/12) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
 | Vendedor Afiliado (18 + 3 do lote 20/12) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | base 64 nesta versão + Operação 12 + lote 20/12 (28) + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Licença Agência (Completo) | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28) + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
 | Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
 
 Transparência sobre o Dev Agente: são 24 skills nesta versão mais 7 do
-lote de 20/12, curadoria focada em agentes de IA. O Completo (R$ 59,90)
-leva todas as categorias, incluindo Operação/Escritório, e o lote de
+lote de 20/12, curadoria focada em agentes de IA. O Completo (R$ 69,90 para novos compradores)
+leva todas as categorias, incluindo Operação/Escritório e Loja/E-commerce, e o lote de
 20/12 inteiro; o Dev Agente é o recorte enxuto para quem só quer esse foco.
 
 ## Escada de confiança
