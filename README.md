@@ -216,6 +216,15 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
   senha) e `real_ugcperformance_nzk` (UGC realista sem clone, personagem
   fictício adulto, rótulo oficial). Premium, Completo e Agência receberam
   o lote inteiro; categorias e profissões, o recorte do seu pacote.
+- **Correção completa de 20/12/2026:** todas as skills desta versão
+  (base, Operação/Escritório e lote de 20/12) foram corrigidas e
+  re-testadas com caso bom, ruim e sutil com número, limite e
+  fonte/método escritos na skill e script que reprova entrada
+  vazia/errada — nunca "passou" vazio. Prova: `nofreeze_render_nzk`
+  de 1/11 para 11/11 defeitos no vídeo difícil e contraste sutil de
+  1,65:1 reprovado. Limite honesto: não é garantia de nunca errar; é
+  critério medido, e skill que só confere declaração diz isso na cara.
+  Nenhuma skill saiu de pacote e nenhum preço mudou.
 - Comprador leva a base desta versão agora e recebe as novas aprovadas na área
   de membros da Kiwify, no mesmo produto: lote mensal por 12 meses no padrão
   e atualização diária por 12 meses, primeiro, no Premium. Preço para novos compradores

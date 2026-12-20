@@ -4,6 +4,20 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-20 — correção completa das skills desta versão
+
+- Todas as skills desta versão (base, Operação/Escritório e lote de
+  20/12/2026) passaram por correção e re-teste: teste bom, ruim e sutil
+  com número, limite e fonte/método escritos na própria skill e script
+  reprovando entrada vazia/errada de forma limpa — nunca "passou" vazio.
+- Prova medida: `nofreeze_render_nzk` saiu de 1/11 para 11/11 defeitos
+  detectados no vídeo difícil; contraste sutil de 1,65:1 foi reprovado;
+  36/36 casos de aprovação/cobrança e rotina conferidos sem falso passe.
+- Limite honesto: correção não é garantia de nunca errar. É critério
+  medido com limite escrito — e quando uma skill só confere a declaração
+  (sem medir o arquivo), isso está dito na própria skill.
+- Nenhuma skill foi retirada de pacote e nenhum preço mudou nesta correção.
+
 ## 2026-12-20 — Operação/Escritório, lote de atualização e Completo
 
 - Novo pacote **Operação / Escritório**: 12 skills nesta versão, R$ 29,90,
