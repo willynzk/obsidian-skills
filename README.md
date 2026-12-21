@@ -21,6 +21,19 @@ Obsidian Skills by willynzk — measured, QC-checked skills for AI agents. The s
 
 ---
 
+## ⚫🟢 SKILLS GRÁTIS / FREE SKILLS
+
+### 👉 [Abrir a pasta `free-skills` / Open the `free-skills` folder](free-skills/)
+
+Código aberto, licença MIT e fora de qualquer pacote pago. Baixe, use, adapte e compartilhe.
+
+Open code, MIT license and outside every paid package. Download, use, adapt and share.
+
+| Skill gratuita / Free skill | O que ela faz / What it does |
+|---|---|
+| **[`manyanswers_bestpick_nzk`](free-skills/manyanswers_bestpick_nzk/)** | Uma pergunta para vários modelos de IA; mostra nome, tempo, custo e nota de cada resposta e escolhe a vencedora com prova. / One question for many AI models; shows name, time, cost and score for each answer and picks the winner with proof. |
+| **[`ultimate_decisionproof_nzk`](free-skills/ultimate_decisionproof_nzk/)** | Confere pagamento real, lucro e risco antes de gastar mais em uma ideia. / Checks real payment, profit and risk before spending more on an idea. |
+
 ## O problema
 
 Sua IA entrega o vídeo parado, a fonte feia, o roteiro sem sentido, o site que
