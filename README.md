@@ -8,7 +8,7 @@
 
 `dev_` · tested, not promised · `> building_`
 
-**[Site oficial PT → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/?lang=pt)** · **[Official site EN](https://willynzk.github.io/obsidian-skills/?lang=en)**
+**[Site oficial PT → willynzk.github.io/obsidian-skills](https://willynzk.github.io/obsidian-skills/?lang=pt&utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills)** · **[Official site EN](https://willynzk.github.io/obsidian-skills/?lang=en&utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills)**
 
 Obsidian Skills by willynzk — measured, QC-checked skills for AI agents. The site is bilingual (PT/EN); packages and prices are the same in both languages.
 
@@ -184,16 +184,16 @@ Começa barato. Completa depois.
 
 | Pacote | Skills | Preço | |
 |---|---:|---:|---|
-| Vídeo / Motion | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv) |
-| Site / Design | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
-| Roteiro / Conteúdo | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
-| Áudio / Vendas / Automação / Qualidade | skills atuais + lote de atualização já publicado | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
-| Operação / Escritório | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
-| Loja / E-commerce | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
-| Segurança Anti-Golpe | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI) |
-| Conteúdo & Social | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **todas as categorias atuais + lote de atualização já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | todas as categorias atuais + lote de atualização já publicado + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| Vídeo / Motion | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Site / Design | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Roteiro / Conteúdo | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Áudio / Vendas / Automação / Qualidade | skills atuais + lote de atualização já publicado | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Operação / Escritório | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Loja / E-commerce | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Segurança Anti-Golpe | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Conteúdo & Social | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **todas as categorias atuais + lote de atualização já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | todas as categorias atuais + lote de atualização já publicado + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
@@ -214,12 +214,12 @@ duas vezes por skills repetidas.
 
 | Pacote | Para quem | Preço | |
 |---|---|---:|---|
-| Lojas Locais | Loja/negócio local: página, oferta, social, conversa | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/Q4VPTcU) |
-| Criador Shorts | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
-| Dev Agente | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
-| Vendedor Afiliado | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | todas as categorias atuais + lote de atualização já publicado + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
-| Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
+| Lojas Locais | Loja/negócio local: página, oferta, social, conversa | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/Q4VPTcU?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Criador Shorts | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Dev Agente | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Vendedor Afiliado | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Licença Agência (Completo) | todas as categorias atuais + lote de atualização já publicado + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 
 Transparência sobre o Dev Agente: curadoria focada em agentes de IA. O Completo (R$ 59,90)
 leva todas as categorias, incluindo Operação/Escritório e Loja/E-commerce, e o lote de
