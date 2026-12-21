@@ -180,8 +180,9 @@ Começa barato. Completa depois.
 | Operação / Escritório | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
 | Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
 | Segurança Anti-Golpe | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce e Segurança Anti-Golpe | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 59,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| Conteúdo & Social | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS) |
+| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 59,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
@@ -206,7 +207,7 @@ duas vezes por skills repetidas.
 | Criador Shorts (22 + 20 do lote 20/12) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
 | Dev Agente (24 + 7 do lote 20/12) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
 | Vendedor Afiliado (18 + 3 do lote 20/12) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + lote 20/12 (28) + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Licença Agência (Completo) | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28) + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
 | Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
 
 Transparência sobre o Dev Agente: são 24 skills nesta versão mais 7 do

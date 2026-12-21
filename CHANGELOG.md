@@ -4,6 +4,11 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-21 — Conteúdo & Social
+
+- Novo pacote Conteúdo & Social (12 skills nesta versão) por R$ 29,90 na Kiwify.
+- Incluído no Completo (R$ 59,90, preço mantido), no Premium e na Licença Agência, já na área de membros.
+
 ## 2026-12-20 — Segurança Anti-Golpe
 
 - Novo pacote Segurança Anti-Golpe (12 skills nesta versão) por R$ 29,90 na Kiwify.
