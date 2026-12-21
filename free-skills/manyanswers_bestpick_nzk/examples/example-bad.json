@@ -1,0 +1,1 @@
+{"prompt": "3 ideias de post para barbearia", "claims_all_free": true, "criteria": [{"name": "clareza", "weight": 2}, {"name": "utilidade", "weight": 3}], "answers": [{"model": "", "text": "resposta qualquer longa o bastante", "latency_s": null, "cost_usd": null, "access": "paid", "scores": {"clareza": 11}}]}
