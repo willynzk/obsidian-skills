@@ -181,4 +181,25 @@ document.getElementById('langEn').addEventListener('click',function(){apply('en'
 var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
 var saved=null;try{saved=localStorage.getItem('obsidian-lang')}catch(e){}
 var initial=(q==='en'||q==='pt')?q:((saved==='en'||saved==='pt')?saved:((navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt':'en'));
-apply(initial)})();</script></body></html>
+apply(initial)})();</script><script>
+/* Contador de visitas sem cookie (Abacus): total = cada carregamento;
+   unico = primeira vez deste navegador (marcador local, sem cookie e sem dado pessoal).
+   Acesso proprio: abrir o site uma vez com ?notrack=1 neste navegador para nao contar;
+   ?notrack=0 volta a contar. */
+(function(){try{
+ if(location.hostname==='localhost'||location.hostname==='127.0.0.1'||location.protocol==='file:')return;
+ if(navigator.webdriver)return;
+ var q=new URLSearchParams(location.search).get('notrack');
+ if(q==='1'){try{localStorage.setItem('obsidian-notrack','1')}catch(e){}return}
+ if(q==='0'){try{localStorage.removeItem('obsidian-notrack')}catch(e){}}
+ try{if(localStorage.getItem('obsidian-notrack')==='1')return}catch(e){}
+ var base='https://abacus.jasoncameron.dev/hit/willynzk-obsidian-skills-2026/';
+ var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});
+ function hit(k){fetch(base+k,{keepalive:true}).catch(function(){})}
+ hit('total-visits');hit('total-'+today);
+ var seen=null,seenDay=null;
+ try{seen=localStorage.getItem('obsidian-visit-seen');seenDay=localStorage.getItem('obsidian-visit-day')}catch(e){}
+ if(!seen){hit('unique-browsers');try{localStorage.setItem('obsidian-visit-seen','1')}catch(e){}}
+ if(seenDay!==today){hit('unique-'+today);try{localStorage.setItem('obsidian-visit-day',today)}catch(e){}}
+}catch(e){}})();
+</script></body></html>
