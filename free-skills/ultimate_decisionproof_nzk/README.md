@@ -16,11 +16,11 @@
 
 ## Short description in simple English
 
-⚫🟢 FREE — Did anyone actually pay for your idea? This free skill helps your artificial intelligence check for real payment, real profit, and a fair test before you spend more money on ads. The code is open, and the license is MIT. It was tested, not promised.
+⚫🟢 FREE — Did anyone actually pay for your idea? This free skill helps your artificial intelligence check for real payment, real profit, and a fair test before you spend more money on ads. The code is open, and the license is MIT.
 
 ## Descrição curta em português simples
 
-⚫🟢 GRÁTIS — Alguém já pagou de verdade pela sua ideia? Esta skill gratuita ajuda a sua inteligência artificial a conferir se existe pagamento de verdade, se sobra lucro de verdade e se o teste foi justo, antes de você gastar mais dinheiro com anúncio. O código é aberto, e a licença é a MIT. Ela foi testada, e não prometida.
+⚫🟢 GRÁTIS — Alguém já pagou de verdade pela sua ideia? Esta skill gratuita ajuda a sua inteligência artificial a conferir se existe pagamento de verdade, se sobra lucro de verdade e se o teste foi justo, antes de você gastar mais dinheiro com anúncio. O código é aberto, e a licença é a MIT.
 
 ---
 
@@ -328,8 +328,6 @@ What it does for you is prevent self-deception:
 - a weak idea stops early and in a cheap way for you;
 - a strong idea only receives more money after showing people paying and profit left over for you;
 - and you never confuse a compliment with proof again.
-
-**It was tested, not promised.**
 
 Made by **Obsidian Skills / willynzk** ⚫🟢
 
@@ -658,8 +656,6 @@ O que ela faz por você é impedir o autoengano:
 - uma ideia fraca para cedo e de um jeito barato para você;
 - uma ideia forte só recebe mais dinheiro depois de mostrar gente pagando e lucro sobrando para você;
 - e você nunca mais confunde um elogio com uma prova.
-
-**Ela foi testada, e não prometida.**
 
 Feita por **Obsidian Skills / willynzk** ⚫🟢
 
