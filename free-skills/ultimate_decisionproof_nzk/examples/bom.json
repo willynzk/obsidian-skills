@@ -1,0 +1,81 @@
+{
+  "decision": {
+    "action": "scale"
+  },
+  "evidence": {
+    "qualified_people": 16,
+    "independent_sources": 4,
+    "recent_episode_and_cost": true,
+    "commitment_level": 5,
+    "negative_cases_sought": 4
+  },
+  "reference_class": {
+    "n": 24,
+    "median": 0.04,
+    "p25": 0.02,
+    "p75": 0.07,
+    "source": "lancamentos comparaveis registrados",
+    "period": "2025-2026",
+    "adjustment_evidence": "lista qualificada propria"
+  },
+  "economics": {
+    "price": 147,
+    "variable_cost_per_customer": 47,
+    "cac_fully_loaded": 55,
+    "cac_includes_time_and_creative": true,
+    "monthly_contribution_per_customer": 100,
+    "expected_life_months": 3,
+    "runway_months": 12,
+    "sensitivity_done": true
+  },
+  "experiment": {
+    "registered_at": "2026-12-01",
+    "started_at": "2026-12-02",
+    "primary_metric": "paid_retained_per_eligible",
+    "success_threshold": 0.05,
+    "guardrails_with_margins": true,
+    "baseline_rate": 0.04,
+    "mde_abs": 0.03,
+    "planned_n": 950,
+    "stopping_rule": "fixed_n",
+    "one_variable_or_factorial": true,
+    "assignment_ratio": 0.5
+  },
+  "results": {
+    "eligible_n": 800,
+    "successes": 64,
+    "source_receipts_checked": true,
+    "peeked_and_stopped_without_sequential": false,
+    "arm_a_n": 400,
+    "arm_b_n": 400,
+    "guardrail_breached": false,
+    "refunds_counted_net": true
+  },
+  "risk": {
+    "max_loss": 500,
+    "kill_criteria": "parar se IC superior abaixo de 5% ou CAC>100",
+    "ruin_possible": false,
+    "correlated_bets_declared": true,
+    "scenarios": [
+      {
+        "probability": 0.35,
+        "payoff": 2000
+      },
+      {
+        "probability": 0.65,
+        "payoff": -400
+      }
+    ]
+  },
+  "claim": {
+    "public_claim": "piloto com escopo e preco claros",
+    "proof_before_publication": true
+  },
+  "learning": {
+    "forecast_probability": 0.35,
+    "resolution_date": "2027-01-15",
+    "outcome": 1,
+    "next_cheapest_falsifier": "replicar em canal frio",
+    "update_rule": "atualizar base rate e Brier"
+  }
+}
