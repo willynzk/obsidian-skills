@@ -47,7 +47,7 @@ Skills medidas em pt-BR valem mais que coleção genérica sem prova.
 
 ## Prova de verdade
 
-Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a prova
+Sem depoimento inventado. Sem contador falso. A prova
 é o número medido no render real:
 
 <img src="assets/demo-noslide-v2.png" alt="noslide_motionenergy_nzk — antes 4,44, depois 10,75" width="100%">
@@ -79,10 +79,10 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 | `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
 | `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
 
-## Skills da base — 64 nesta versão
+## Skills da base
 
 <details>
-<summary><strong>Vídeo / Motion — 18</strong></summary>
+<summary><strong>Vídeo / Motion</strong></summary>
 
 `animate_gsap_nzk` · `camera_parallax_nzk` · `change_cadence_nzk` ·
 `character_emotion_nzk` · `cut_beat_nzk` · `loop_seam_nzk` ·
@@ -94,7 +94,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 </details>
 
 <details>
-<summary><strong>Site / Design — 17</strong></summary>
+<summary><strong>Site / Design</strong></summary>
 
 `access_accessibility_nzk` · `case_portfolio_nzk` · `chat_catalog_nzk` ·
 `checkout_trust_nzk` · `color_system_nzk` · `data_privacy_nzk` ·
@@ -106,7 +106,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 </details>
 
 <details>
-<summary><strong>Roteiro / Conteúdo — 15</strong></summary>
+<summary><strong>Roteiro / Conteúdo</strong></summary>
 
 `art_algorithm_nzk` · `art_direction_nzk` · `body_anatomy_nzk` ·
 `comment_funnel_nzk` · `cover_thumbnail_nzk` · `find_metadata_nzk` ·
@@ -117,7 +117,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 </details>
 
 <details>
-<summary><strong>Áudio / Vendas / Automação / Qualidade — 14</strong></summary>
+<summary><strong>Áudio / Vendas / Automação / Qualidade</strong></summary>
 
 `audit_license_nzk` · `caption_readability_nzk` · `ebook_pdf_nzk` ·
 `growth_marketing_nzk` · `guard_safezone_nzk` · `media_ledger_nzk` ·
@@ -128,7 +128,7 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 </details>
 
 <details>
-<summary><strong>Operação / Escritório — 12 nesta versão</strong></summary>
+<summary><strong>Operação / Escritório</strong></summary>
 
 `action_meeting_nzk` · `clean_spreadsheet_nzk` · `count_stock_nzk` ·
 `find_document_nzk` · `lock_calendar_nzk` · `price_quote_nzk` ·
@@ -143,7 +143,7 @@ e na Licença Agência.
 </details>
 
 <details>
-<summary><strong>Loja / E-commerce — 12 nesta versão</strong></summary>
+<summary><strong>Loja / E-commerce</strong></summary>
 
 `sell_listing_nzk` · `margin_profit_nzk` · `price_competitor_nzk` ·
 `stock_reorder_nzk` · `ship_freight_nzk` · `return_refund_nzk` ·
@@ -159,15 +159,13 @@ declarados da loja; não buscam preço, taxa ou estoque ao vivo.
 </details>
 
 <details>
-<summary><strong>Lote de atualização 2026-12-20 — 28 skills, já publicado</strong></summary>
+<summary><strong>Lote de atualização 2026-12-20 — já publicado</strong></summary>
 
 `axis_continuity_nzk` · `buttery_easing_nzk` · `cast_voiceprofiles_nzk` · `cinema_shutter_nzk` · `darkvoice_narration_nzk` · `demo_herovideo_nzk` · `momentum_overlap_nzk` · `organic_arcs_nzk` · `proof_honest_nzk` · `seo_indexable_nzk` · `sharp_focus_nzk` · `shield_loginsecurity_nzk` · `solid_silhouette_nzk` · `stable_flicker_nzk` · `steady_stabilizer_nzk` · `sync_lipsync_nzk` · `proof_codereview_nzk` · `notemplate_designer_nzk` · `windup_anticipation_nzk` · `alive_secondary_nzk` · `bouncy_squashstretch_nzk` · `lock_approval_nzk` · `bold_exaggeration_nzk` · `true_photoqc_nzk` · `keypose_breakdown_nzk` · `fresh_series_nzk` · `solid_volume_nzk` · `real_ugcperformance_nzk`
 
 Já publicado na área de membros da Kiwify, como novo arquivo no mesmo
 produto comprado: lote inteiro no Premium, Completo e Agência; recorte
-em cada categoria e profissão (Vídeo/Motion 18 · Criador Shorts 20 ·
-Dev Agente 7 · Áudio/Vendas/Automação/Qualidade 5 · Site/Design 4 ·
-Roteiro/Conteúdo 4 · Lojas Locais 4 · Vendedor Afiliado 3).
+em cada categoria e profissão .
 
 </details>
 
@@ -186,20 +184,20 @@ Começa barato. Completa depois.
 
 | Pacote | Skills | Preço | |
 |---|---:|---:|---|
-| Vídeo / Motion | 18 nesta versão + 18 do lote 20/12 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv) |
-| Site / Design | 17 nesta versão + 4 do lote 20/12 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
-| Roteiro / Conteúdo | 15 nesta versão + 4 do lote 20/12 | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
-| Áudio / Vendas / Automação / Qualidade | 14 nesta versão + 5 do lote 20/12 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
-| Operação / Escritório | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
-| Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
-| Segurança Anti-Golpe | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI) |
-| Conteúdo & Social | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 59,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
-| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
+| Vídeo / Motion | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv) |
+| Site / Design | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs) |
+| Roteiro / Conteúdo | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC) |
+| Áudio / Vendas / Automação / Qualidade | skills atuais + lote de atualização já publicado | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
+| Operação / Escritório | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
+| Loja / E-commerce | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
+| Segurança Anti-Golpe | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI) |
+| Conteúdo & Social | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS) |
+| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **todas as categorias atuais + lote de atualização já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | todas as categorias atuais + lote de atualização já publicado + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
-- Você leva a base de 64 skills desta versão agora; o lote de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões) e Operação/Escritório, Loja/E-commerce e Segurança Anti-Golpe já estão lá para Completo, Premium e Agência. Quem já tinha o Completo faz o upgrade para incluir Loja/E-commerce por R$ 9,90; o Completo custa R$ 59,90 para novos compradores. As próximas skills aprovadas entram como
+- Você leva as skills atuais de todas as categorias; o lote de atualização de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões), junto com Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social para Completo, Premium e Agência. O Completo custa R$ 59,90. As próximas skills aprovadas entram como
   novo arquivo na área de membros da Kiwify, no mesmo produto comprado, sem
   precisar comprar de novo: lote mensal por 12 meses no padrão e atualização
   diária por 12 meses no Premium. O preço para novos compradores pode subir.
@@ -210,21 +208,20 @@ Começa barato. Completa depois.
 ## Pacotes por profissão
 
 Quem não quer montar seleção skill por skill entra pelo trabalho.
-As contagens abaixo são desta versão. Atenção: os recortes por profissão
+Atenção: os recortes por profissão
 se sobrepõem — confira a lista antes de comprar dois deles, para não pagar
 duas vezes por skills repetidas.
 
 | Pacote | Para quem | Preço | |
 |---|---|---:|---|
-| Lojas Locais (20 + 4 do lote 20/12) | Loja/negócio local: página, oferta, social, conversa | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/Q4VPTcU) |
-| Criador Shorts (22 + 20 do lote 20/12) | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
-| Dev Agente (24 + 7 do lote 20/12) | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
-| Vendedor Afiliado (18 + 3 do lote 20/12) | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
-| Licença Agência (Completo) | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + Segurança Anti-Golpe 12 + Conteúdo & Social 12 + lote 20/12 (28) + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
+| Lojas Locais | Loja/negócio local: página, oferta, social, conversa | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/Q4VPTcU) |
+| Criador Shorts | Vídeo curto: roteiro, retenção, capa, motion, legenda | R$ 39,90 | [Comprar](https://pay.kiwify.com.br/V2a2rgY) |
+| Dev Agente | Agentes de IA: prova, licença, teste, site, qualidade | R$ 49,90 | [Comprar](https://pay.kiwify.com.br/dQ5vozC) |
+| Vendedor Afiliado | Oferta, preço, copy, carrossel sem inventar resultado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZrMKprn) |
+| Licença Agência (Completo) | todas as categorias atuais + lote de atualização já publicado + lote mensal por 12 meses; equipe usando em clientes, sem revender skills | R$ 197 | [Comprar](https://pay.kiwify.com.br/20ssBkr) |
 | Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
 
-Transparência sobre o Dev Agente: são 24 skills nesta versão mais 7 do
-lote de 20/12, curadoria focada em agentes de IA. O Completo (R$ 59,90 para novos compradores)
+Transparência sobre o Dev Agente: curadoria focada em agentes de IA. O Completo (R$ 59,90)
 leva todas as categorias, incluindo Operação/Escritório e Loja/E-commerce, e o lote de
 20/12 inteiro; o Dev Agente é o recorte enxuto para quem só quer esse foco.
 
@@ -245,7 +242,7 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 
 ## Atualização já entregue
 
-- O lote de 20/12/2026 (28 skills) já está publicado na área de membros da
+- O lote de atualização de 20/12/2026 já está publicado na área de membros da
   Kiwify — incluindo `shield_loginsecurity_nzk` (login que não abre sem
   senha) e `real_ugcperformance_nzk` (UGC realista sem clone, personagem
   fictício adulto, rótulo oficial). Premium, Completo e Agência receberam
@@ -266,7 +263,7 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 
 ## Honestidade
 
-- **0 depoimentos ainda.** Quando houver venda e resultado, entra aqui com prova.
+- Sem depoimento inventado; resultado só entra aqui com prova.
 - Este repositório é a **vitrine**: demos, números e changelog públicos.
   As skills completas ficam no pacote — não neste repo.
 - Atualizações e correções ficam registradas no [CHANGELOG](CHANGELOG.md).
