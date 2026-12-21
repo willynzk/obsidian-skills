@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Obsidian Skills — skills medidas. Sua IA errando menos." width="100%">
+<img src="assets/hero-v2.png" alt="Obsidian Skills — skills medidas. Sua IA errando menos." width="100%">
 
 # Obsidian Skills
 
@@ -14,8 +14,8 @@ Obsidian Skills by willynzk — measured, QC-checked skills for AI agents. The s
 
 [![skills](https://img.shields.io/badge/skills-medidas_QC-4ade80?style=flat-square)](#skills-do-pacote-atual)
 [![categorias](https://img.shields.io/badge/categorias-6-4ade80?style=flat-square)](#pacotes)
-[![atualização](https://img.shields.io/badge/premium-atualização_diária-4ade80?style=flat-square)](#pacotes)
-[![prova](https://img.shields.io/badge/prova-número_medido-4ade80?style=flat-square)](#prova-de-verdade)
+[![atualização](https://img.shields.io/badge/premium-atualiza%C3%A7%C3%A3o_di%C3%A1ria-4ade80?style=flat-square)](#pacotes)
+[![prova](https://img.shields.io/badge/prova-n%C3%BAmero_medido-4ade80?style=flat-square)](#prova-de-verdade)
 
 </div>
 
@@ -50,7 +50,7 @@ Skills medidas em pt-BR valem mais que coleção genérica sem prova.
 Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a prova
 é o número medido no render real:
 
-<img src="assets/demo-noslide.png" alt="noslide_motionenergy_nzk — antes 4,44, depois 10,75" width="100%">
+<img src="assets/demo-noslide-v2.png" alt="noslide_motionenergy_nzk — antes 4,44, depois 10,75" width="100%">
 
 | Métrica | Antes | Depois | Limite da skill |
 |---|---:|---:|---:|
@@ -58,11 +58,11 @@ Sem depoimento inventado. Sem contador falso. **Zero vendas até aqui** — a pr
 | Frames parados | 24% | **9%** | ≤ 20% |
 | Maior trecho parado | 9,25s | **2,00s** | ≤ 4,0s |
 
-<img src="assets/demo-typography.png" alt="font_typography_nzk — fonte default vs fonte com personalidade" width="100%">
+<img src="assets/demo-typography-v2.png" alt="font_typography_nzk — fonte default vs fonte com personalidade" width="100%">
 
 ## Um pacote. Seis frentes.
 
-<img src="assets/categories.png" alt="Vídeo/motion · site/design · roteiro/conteúdo · áudio/vendas/automação · operação/escritório · loja/e-commerce" width="100%">
+<img src="assets/categories-v2.png" alt="Vídeo/motion · site/design · roteiro/conteúdo · áudio/vendas/automação · operação/escritório · loja/e-commerce" width="100%">
 
 ## Skills em destaque
 

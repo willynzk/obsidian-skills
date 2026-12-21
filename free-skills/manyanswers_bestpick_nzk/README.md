@@ -1,5 +1,7 @@
 # ⚫🟢 manyanswers_bestpick_nzk — FREE
 
+<img src="assets/hero-v2.png" alt="manyanswers_bestpick_nzk" width="100%">
+
 **One question. Many AI models. One winner — with proof.**
 
 You ask the same question to different models. This free skill shows you the competition: name, time, cost and score of each answer, on the same ruler. Then it picks the winner and tells you why.
