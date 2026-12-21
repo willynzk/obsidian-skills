@@ -179,12 +179,12 @@ Começa barato. Completa depois.
 | Áudio / Vendas / Automação / Qualidade | 14 nesta versão + 5 do lote 20/12 | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC) |
 | Operação / Escritório | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd) |
 | Loja / E-commerce | 12 nesta versão | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório e Loja/E-commerce | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 69,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
+| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório e Loja/E-commerce | **base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28), já na área de membros + lote mensal por 12 meses** | **R$ 59,90** (upgrade de quem já tinha o Completo: R$ 9,90) | [Comprar](https://pay.kiwify.com.br/ahNhB4c) |
 | **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | base 64 nesta versão + Operação 12 + Loja/E-commerce 12 + lote 20/12 (28) + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
 - Garantia de 7 dias (14 dias no Premium).
-- Você leva a base de 64 skills desta versão agora; o lote de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões) e Operação/Escritório e Loja/E-commerce já estão lá para Completo, Premium e Agência. Quem já tinha o Completo faz o upgrade para incluir Loja/E-commerce por R$ 9,90; o Completo custa R$ 69,90 para novos compradores. As próximas skills aprovadas entram como
+- Você leva a base de 64 skills desta versão agora; o lote de 20/12/2026 já está publicado na área de membros (inteiro no Premium/Completo/Agência, recorte nas categorias e profissões) e Operação/Escritório e Loja/E-commerce já estão lá para Completo, Premium e Agência. Quem já tinha o Completo faz o upgrade para incluir Loja/E-commerce por R$ 9,90; o Completo custa R$ 59,90 para novos compradores. As próximas skills aprovadas entram como
   novo arquivo na área de membros da Kiwify, no mesmo produto comprado, sem
   precisar comprar de novo: lote mensal por 12 meses no padrão e atualização
   diária por 12 meses no Premium. O preço para novos compradores pode subir.
@@ -209,7 +209,7 @@ duas vezes por skills repetidas.
 | Kit Instalação Rápida | Extra de checkout para começar sem travar — **não inclui skills**, só instalação/configuração | R$ 9,90 | [Comprar](https://pay.kiwify.com.br/15F3rgT) |
 
 Transparência sobre o Dev Agente: são 24 skills nesta versão mais 7 do
-lote de 20/12, curadoria focada em agentes de IA. O Completo (R$ 69,90 para novos compradores)
+lote de 20/12, curadoria focada em agentes de IA. O Completo (R$ 59,90 para novos compradores)
 leva todas as categorias, incluindo Operação/Escritório e Loja/E-commerce, e o lote de
 20/12 inteiro; o Dev Agente é o recorte enxuto para quem só quer esse foco.
 
