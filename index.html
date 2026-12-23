@@ -239,14 +239,25 @@ apply(initial)})();</script><script>
  if(seenDay!==today){hit('unique-'+today);try{localStorage.setItem('obsidian-visit-day',today)}catch(e){}}
 }catch(e){}})();
 </script><script>
-/* Origem da venda: repassa utm_*/src/sck da URL do site para os links de compra da Kiwify. */
+/* Origem da venda: repassa os parametros utm, src e sck da URL do site para os links de compra da Kiwify.
+   Reaplica no clique (se algo reescrever o href depois da carga, a origem nao volta a "site"),
+   espelha utm_source em src/sck (campos de origem que a Kiwify le) e guarda na sessao
+   para sobreviver a troca de idioma/recarga sem os parametros na URL. */
 (function(){try{
- var q=new URLSearchParams(location.search), keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'], has=false;
- keys.forEach(function(k){if(q.get(k))has=true});
+ var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'];
+ var q=new URLSearchParams(location.search), vals={}, has=false;
+ keys.forEach(function(k){var v=q.get(k);if(v){vals[k]=v;has=true}});
+ if(has){try{sessionStorage.setItem('obsidian-utm',JSON.stringify(vals))}catch(e){}}
+ else{try{vals=JSON.parse(sessionStorage.getItem('obsidian-utm')||'{}');has=Object.keys(vals).length>0}catch(e){}}
  if(!has)return;
- document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
-  try{var u=new URL(a.href);keys.forEach(function(k){var v=q.get(k);if(v)u.searchParams.set(k,v)});a.href=u.toString()}catch(e){}
- });
+ if(vals.utm_source&&!vals.src)vals.src=vals.utm_source;
+ if(vals.utm_source&&!vals.sck)vals.sck=vals.utm_source;
+ function apply(a){try{var u=new URL(a.href);keys.forEach(function(k){if(vals[k])u.searchParams.set(k,vals[k])});a.href=u.toString()}catch(e){}}
+ document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(apply);
+ document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify.com.br"]');
+  if(a)apply(a);
+ },true);
 }catch(e){}})();
 </script><script>
 /* Origem da visita e clique no checkout, sem cookie e sem dado pessoal (Abacus).
