@@ -214,4 +214,51 @@ apply(initial)})();</script><script>
   try{var u=new URL(a.href);keys.forEach(function(k){var v=q.get(k);if(v)u.searchParams.set(k,v)});a.href=u.toString()}catch(e){}
  });
 }catch(e){}})();
+</script><script>
+/* Origem da visita e clique no checkout, sem cookie e sem dado pessoal (Abacus).
+   Origem: utm_source da URL quando houver; senao o site de onde a pessoa veio
+   (instagram, tiktok, youtube, x, reddit, google); senao "direto".
+   Conta: origin-<origem>, origin-<origem>-<dia>, checkout-click,
+   checkout-<origem>, checkout-<origem>-<dia> e checkout-product-<id>.
+   Teste sem poluir numero real: abrir com ?tracktest=1 usa prefixo test-.
+   Sem utm na URL e com origem conhecida, o link da Kiwify leva
+   utm_source=<origem> para a compra registrar de onde veio. */
+(function(){try{
+ if(location.hostname==='localhost'||location.hostname==='127.0.0.1'||location.protocol==='file:')return;
+ if(navigator.webdriver)return;
+ var q=new URLSearchParams(location.search);
+ if(q.get('notrack')==='1')return;
+ try{if(localStorage.getItem('obsidian-notrack')==='1'&&q.get('notrack')!=='0')return}catch(e){}
+ var test=q.get('tracktest')==='1';
+ var prefix=test?'test-':'';
+ function clean(s){return String(s||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30)}
+ var aliases={ig:'instagram',insta:'instagram',yt:'youtube',twitter:'x',tt:'tiktok'};
+ var origin=clean(q.get('utm_source'));
+ if(aliases[origin])origin=aliases[origin];
+ if(!origin){
+  var ref='';try{ref=new URL(document.referrer).hostname.toLowerCase()}catch(e){}
+  if(/(^|\.)instagram\.com$/.test(ref))origin='instagram';
+  else if(/(^|\.)tiktok\.com$/.test(ref))origin='tiktok';
+  else if(/(^|\.)(youtube\.com|youtu\.be)$/.test(ref))origin='youtube';
+  else if(/(^|\.)(x\.com|twitter\.com|t\.co)$/.test(ref))origin='x';
+  else if(/(^|\.)reddit\.com$/.test(ref))origin='reddit';
+  else if(/(^|\.)google\./.test(ref))origin='google';
+  else origin='direto';
+ }
+ var base='https://abacus.jasoncameron.dev/hit/willynzk-obsidian-skills-2026/';
+ var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});
+ function hit(k){fetch(base+prefix+k,{keepalive:true}).catch(function(){})}
+ hit('origin-'+origin);hit('origin-'+origin+'-'+today);
+ if(!q.get('utm_source')&&origin!=='direto'){
+  document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
+   try{var u=new URL(a.href);u.searchParams.set('utm_source',origin);a.href=u.toString()}catch(e){}
+  });
+ }
+ document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify.com.br"]');
+  if(!a)return;
+  hit('checkout-click');hit('checkout-'+origin);hit('checkout-'+origin+'-'+today);
+  try{var id=clean(new URL(a.href).pathname.replace(/\//g,''));if(id)hit('checkout-product-'+id)}catch(err){}
+ },true);
+}catch(e){}})();
 </script></body></html>
