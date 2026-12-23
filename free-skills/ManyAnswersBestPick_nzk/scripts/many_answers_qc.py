@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""manyanswers_bestpick_nzk: compara respostas de modelos diferentes
+"""ManyAnswersBestPick_nzk: compara respostas de modelos diferentes
 com nome, tempo, custo e nota na mesma regua. Stdlib, sem chave."""
 import json,sys,hashlib
 def main():

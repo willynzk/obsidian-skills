@@ -1,4 +1,4 @@
-# ultimate_decisionproof_nzk
+# DecisionProof_nzk
 
 Uma skill de decisão com prova: **não prevê o futuro e não garante
 venda**. Ela junta, num portão só, as defesas que normalmente ficam

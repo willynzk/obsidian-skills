@@ -4,6 +4,14 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-23 — nomes das skills no padrão novo
+
+- Todas as skills foram renomeadas para o padrão de nome composto legível
+  com só `_nzk` no fim (ex.: `AdsRadar_nzk`), no site, neste repositório
+  e nos pacotes. É só o nome: conteúdo, pacotes e preços não mudaram.
+- As entradas antigas deste changelog mantêm os nomes da época como
+  registro histórico.
+
 ## 2026-12-21 — Conteúdo & Social
 
 - Novo pacote Conteúdo & Social por R$ 29,90 na Kiwify.

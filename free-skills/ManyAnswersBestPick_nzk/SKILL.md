@@ -1,4 +1,4 @@
-# many_answers_qc — manyanswers_bestpick_nzk
+# many_answers_qc — ManyAnswersBestPick_nzk
 
 Compara respostas de **vários modelos diferentes** para a mesma
 pergunta e mostra, para quem usar a skill, o **nome de cada modelo**,

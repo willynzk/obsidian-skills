@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ultimate_decisionproof_nzk: judge a money decision by evidence, base rate,
+"""DecisionProof_nzk: judge a money decision by evidence, base rate,
 economics, experiment integrity, downside and learning. Stdlib only.
 Approval means the decision process is sound; it never guarantees sales."""
 import json, math, sys

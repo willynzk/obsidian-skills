@@ -31,8 +31,8 @@ Open code, MIT license and outside every paid package. Download, use, adapt and 
 
 | Skill gratuita / Free skill | O que ela faz / What it does |
 |---|---|
-| **[`manyanswers_bestpick_nzk`](free-skills/manyanswers_bestpick_nzk/)** | Uma pergunta para vários modelos de IA; mostra nome, tempo, custo e nota de cada resposta e escolhe a vencedora com prova. / One question for many AI models; shows name, time, cost and score for each answer and picks the winner with proof. |
-| **[`ultimate_decisionproof_nzk`](free-skills/ultimate_decisionproof_nzk/)** | Confere pagamento real, lucro e risco antes de gastar mais em uma ideia. / Checks real payment, profit and risk before spending more on an idea. |
+| **[`ManyAnswersBestPick_nzk`](free-skills/ManyAnswersBestPick_nzk/)** | Uma pergunta para vários modelos de IA; mostra nome, tempo, custo e nota de cada resposta e escolhe a vencedora com prova. / One question for many AI models; shows name, time, cost and score for each answer and picks the winner with proof. |
+| **[`DecisionProof_nzk`](free-skills/DecisionProof_nzk/)** | Confere pagamento real, lucro e risco antes de gastar mais em uma ideia. / Checks real payment, profit and risk before spending more on an idea. |
 
 ## O problema
 
@@ -50,7 +50,7 @@ Skills medidas em pt-BR valem mais que coleção genérica sem prova.
 Sem depoimento inventado. Sem contador falso. A prova
 é o número medido no render real:
 
-<img src="assets/demo-noslide-v2.png" alt="noslide_motionenergy_nzk — antes 4,44, depois 10,75" width="100%">
+<img src="assets/demo-noslide-v2.png" alt="NoSlideMotionEnergy_nzk — antes 4,44, depois 10,75" width="100%">
 
 | Métrica | Antes | Depois | Limite da skill |
 |---|---:|---:|---:|
@@ -58,7 +58,7 @@ Sem depoimento inventado. Sem contador falso. A prova
 | Frames parados | 24% | **9%** | ≤ 20% |
 | Maior trecho parado | 9,25s | **2,00s** | ≤ 4,0s |
 
-<img src="assets/demo-typography-v2.png" alt="font_typography_nzk — fonte default vs fonte com personalidade" width="100%">
+<img src="assets/demo-typography-v2.png" alt="FontPersonality_nzk — fonte default vs fonte com personalidade" width="100%">
 
 ## Um pacote. Seis frentes.
 
@@ -68,72 +68,72 @@ Sem depoimento inventado. Sem contador falso. A prova
 
 | Skill | O que ela faz | Demo de 3 segundos |
 |---|---|---|
-| `noslide_motionenergy_nzk` | Movimento medido, slide reprovado | Sua IA fez um slide. A gente mede e reprova. |
-| `motion_design_nzk` | Movimento com antecipação, ritmo e saída | Mesma cena. Outro movimento. |
-| `script_master_nzk` | Roteiro que faz sentido e já nasce filmável | Roteiro sem sentido não passa da primeira frase. |
-| `font_typography_nzk` | Tipografia com personalidade | Fonte feia mata a peça antes do play. |
-| `quality_4k_nzk` | Máximo de qualidade sem estragar | Qualidade máxima sem inventar detalhe. |
-| `site_conversion_nzk` | Página curta que vende sem enrolar | Página curta, prova na tela, botão único. |
-| `cover_thumbnail_nzk` | Capa e título que vendem o clique | Capa que para o dedo em 320 pixels. |
-| `comment_funnel_nzk` | Comenta-palavra conferido antes de postar | Comenta a palavra, recebe o ganho. Sem furo. |
-| `audit_license_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
-| `style_atlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
+| `NoSlideMotionEnergy_nzk` | Movimento medido, slide reprovado | Sua IA fez um slide. A gente mede e reprova. |
+| `MotionDesign_nzk` | Movimento com antecipação, ritmo e saída | Mesma cena. Outro movimento. |
+| `FilmableScript_nzk` | Roteiro que faz sentido e já nasce filmável | Roteiro sem sentido não passa da primeira frase. |
+| `FontPersonality_nzk` | Tipografia com personalidade | Fonte feia mata a peça antes do play. |
+| `Upscale4K_nzk` | Máximo de qualidade sem estragar | Qualidade máxima sem inventar detalhe. |
+| `SiteConversion_nzk` | Página curta que vende sem enrolar | Página curta, prova na tela, botão único. |
+| `CoverThumbnail_nzk` | Capa e título que vendem o clique | Capa que para o dedo em 320 pixels. |
+| `CommentFunnel_nzk` | Comenta-palavra conferido antes de postar | Comenta a palavra, recebe o ganho. Sem furo. |
+| `SkillLicenseAudit_nzk` | Não instalar nem vender no escuro | Skill popular não é skill segura. Audita antes. |
+| `StyleAtlas_nzk` | Estilo certo, sem mistura aleatória | Um estilo dominante. Zero mistura aleatória. |
 
 ## Skills da base
 
 <details>
 <summary><strong>Vídeo / Motion</strong></summary>
 
-`animate_gsap_nzk` · `camera_parallax_nzk` · `change_cadence_nzk` ·
-`character_emotion_nzk` · `cut_beat_nzk` · `loop_seam_nzk` ·
-`mascot_3d_nzk` · `match_colorgrade_nzk` · `model_3d_nzk` ·
-`motion_design_nzk` · `nofreeze_render_nzk` · `noslide_motionenergy_nzk` ·
-`render_programmatic_nzk` · `smooth_cadence_nzk` · `sound_sfx_nzk` ·
-`template_render_nzk` · `video_remotion_nzk` · `word_kinetic_nzk`
+`AnimateGSAP_nzk` · `CameraParallax_nzk` · `VisualCadence_nzk` ·
+`CharacterActing_nzk` · `CutBeat_nzk` · `SeamlessLoop_nzk` ·
+`GroundedMascot3D_nzk` · `MatchColorGrade_nzk` · `Model3DRender_nzk` ·
+`MotionDesign_nzk` · `NoFreezeRender_nzk` · `NoSlideMotionEnergy_nzk` ·
+`CodeVideoRender_nzk` · `SmoothCadence_nzk` · `SFXSync_nzk` ·
+`MotionTemplates_nzk` · `RemotionVideo_nzk` · `KineticWords_nzk`
 
 </details>
 
 <details>
 <summary><strong>Site / Design</strong></summary>
 
-`access_accessibility_nzk` · `case_portfolio_nzk` · `chat_catalog_nzk` ·
-`checkout_trust_nzk` · `color_system_nzk` · `data_privacy_nzk` ·
-`easy_uiux_nzk` · `fast_performance_nzk` · `local_seo_nzk` ·
-`mobile_responsive_nzk` · `offer_copy_nzk` · `scroll_motion_nzk` ·
-`secret_terminal_nzk` · `site_conversion_nzk` · `source_analytics_nzk` ·
-`system_tokens_nzk` · `unique_frontend_nzk`
+`FormAccess_nzk` · `PortfolioProof_nzk` · `ChatCatalog_nzk` ·
+`CheckoutTrust_nzk` · `ColorSystem_nzk` · `DataPrivacy_nzk` ·
+`EasyUIUX_nzk` · `FastSiteSEO_nzk` · `LocalSEO_nzk` ·
+`MobileFirst_nzk` · `OfferCopy_nzk` · `SmoothScrollMotion_nzk` ·
+`DarkTerminal_nzk` · `SiteConversion_nzk` · `SalesSource_nzk` ·
+`DesignTokens_nzk` · `FrontendIdentity_nzk`
 
 </details>
 
 <details>
 <summary><strong>Roteiro / Conteúdo</strong></summary>
 
-`art_algorithm_nzk` · `art_direction_nzk` · `body_anatomy_nzk` ·
-`comment_funnel_nzk` · `cover_thumbnail_nzk` · `find_metadata_nzk` ·
-`font_typography_nzk` · `hold_retention_nzk` · `photo_social_nzk` ·
-`poster_canvas_nzk` · `script_master_nzk` · `slide_deck_nzk` ·
-`story_continuity_nzk` · `style_atlas_nzk` · `swipe_carousel_nzk`
+`AlgorithmicArt_nzk` · `ArtDirection_nzk` · `AnatomyExplainer_nzk` ·
+`CommentFunnel_nzk` · `CoverThumbnail_nzk` · `VideoMetadata_nzk` ·
+`FontPersonality_nzk` · `RetentionGates_nzk` · `SocialPhotoKit_nzk` ·
+`PosterDesign_nzk` · `FilmableScript_nzk` · `SlideDeck_nzk` ·
+`StoryContinuity_nzk` · `StyleAtlas_nzk` · `SwipeCarousel_nzk`
 
 </details>
 
 <details>
 <summary><strong>Áudio / Vendas / Automação / Qualidade</strong></summary>
 
-`audit_license_nzk` · `caption_readability_nzk` · `ebook_pdf_nzk` ·
-`growth_marketing_nzk` · `guard_safezone_nzk` · `media_ledger_nzk` ·
-`music_ducking_nzk` · `price_package_nzk` · `proof_browser_nzk` ·
-`quality_4k_nzk` · `test_abtest_nzk` · `test_playwright_nzk` ·
-`voice_tts_nzk` · `volume_loudness_nzk`
+`SkillLicenseAudit_nzk` · `CaptionReadability_nzk` · `EbookPDF_nzk` ·
+`GrowthMarketing_nzk` · `GuardSafeZone_nzk` · `MediaLicenseLedger_nzk` ·
+`MusicDucking_nzk` · `PricingPackage_nzk` · `ProofBrowser_nzk` ·
+`Upscale4K_nzk` · `HonestABTest_nzk` · `PlaywrightTest_nzk` ·
+`TTSReadyScript_nzk` · `LoudnessCheck_nzk`
 
 </details>
 
 <details>
 <summary><strong>Operação / Escritório</strong></summary>
 
-`action_meeting_nzk` · `clean_spreadsheet_nzk` · `count_stock_nzk` ·
-`find_document_nzk` · `lock_calendar_nzk` · `price_quote_nzk` ·
-`prove_expense_nzk` · `rank_tasks_nzk` · `reply_support_nzk` ·
-`return_customer_nzk` · `send_campaign_nzk` · `track_invoice_nzk`
+`MeetingActions_nzk` · `CleanSpreadsheet_nzk` · `CountStock_nzk` ·
+`DocumentFinder_nzk` · `NoClashCalendar_nzk` · `ClearQuote_nzk` ·
+`ExpenseProof_nzk` · `TaskPriority_nzk` · `SupportReplies_nzk` ·
+`CustomerFollowUp_nzk` · `EmailCampaign_nzk` · `OverdueInvoice_nzk`
 
 Ata que vira ação, planilha conferida, estoque, documento, agenda,
 orçamento, recibo, tarefa, atendimento, retorno ao cliente, e-mail e
@@ -145,10 +145,10 @@ e na Licença Agência.
 <details>
 <summary><strong>Loja / E-commerce</strong></summary>
 
-`sell_listing_nzk` · `margin_profit_nzk` · `price_competitor_nzk` ·
-`stock_reorder_nzk` · `ship_freight_nzk` · `return_refund_nzk` ·
-`review_trust_nzk` · `coupon_discount_nzk` · `cart_abandon_nzk` ·
-`photo_product_nzk` · `search_keyword_nzk` · `order_fulfillment_nzk`
+`CompleteListing_nzk` · `TrueMargin_nzk` · `PriceVsCompetitor_nzk` ·
+`ReorderAlert_nzk` · `ShippingPromise_nzk` · `ReturnsCheck_nzk` ·
+`ReviewControl_nzk` · `SmartCoupon_nzk` · `CartRecovery_nzk` ·
+`ProductPhotos_nzk` · `ListingKeywords_nzk` · `OrderFulfillment_nzk`
 
 Anúncio, margem, preço, estoque, frete, devolução, avaliação, cupom,
 carrinho, foto, busca e envio conferidos com número antes de perder
@@ -161,7 +161,7 @@ declarados da loja; não buscam preço, taxa ou estoque ao vivo.
 <details>
 <summary><strong>Lote de atualização 2026-12-20 — já publicado</strong></summary>
 
-`axis_continuity_nzk` · `buttery_easing_nzk` · `cast_voiceprofiles_nzk` · `cinema_shutter_nzk` · `darkvoice_narration_nzk` · `demo_herovideo_nzk` · `momentum_overlap_nzk` · `organic_arcs_nzk` · `proof_honest_nzk` · `seo_indexable_nzk` · `sharp_focus_nzk` · `shield_loginsecurity_nzk` · `solid_silhouette_nzk` · `stable_flicker_nzk` · `steady_stabilizer_nzk` · `sync_lipsync_nzk` · `proof_codereview_nzk` · `notemplate_designer_nzk` · `windup_anticipation_nzk` · `alive_secondary_nzk` · `bouncy_squashstretch_nzk` · `lock_approval_nzk` · `bold_exaggeration_nzk` · `true_photoqc_nzk` · `keypose_breakdown_nzk` · `fresh_series_nzk` · `solid_volume_nzk` · `real_ugcperformance_nzk`
+`ScreenDirection_nzk` · `ButteryEasing_nzk` · `CastVoiceProfiles_nzk` · `MotionBlurShutter_nzk` · `DarkVoiceNarration_nzk` · `HeroVideoDemo_nzk` · `FollowThroughOverlap_nzk` · `OrganicArcs_nzk` · `ZeroSalesProof_nzk` · `SEOIndexable_nzk` · `SharpFocus_nzk` · `LoginShield_nzk` · `SolidSilhouette_nzk` · `FlickerFree_nzk` · `SteadyCamera_nzk` · `LipSync_nzk` · `ProofCodeReview_nzk` · `AntiTemplateDesign_nzk` · `WindupAction_nzk` · `LivingDetails_nzk` · `BouncySquashStretch_nzk` · `LockApproval_nzk` · `BoldExaggeration_nzk` · `GeneratedPhotoCheck_nzk` · `KeyPoseBreakdown_nzk` · `SeriesVariety_nzk` · `SolidVolume_nzk` · `RealisticUGC_nzk`
 
 Já publicado na área de membros da Kiwify, como novo arquivo no mesmo
 produto comprado: lote inteiro no Premium, Completo e Agência; recorte
@@ -173,7 +173,7 @@ em cada categoria e profissão .
 <details>
 <summary><strong>Lote de atualização 2026-12-23 — já publicado</strong></summary>
 
-`AdsRadar_nzk` · `glowing_rimlight_nzk` · `glossy_clearcoat_nzk` · `rainbow_thinfilm_nzk` · `raised_displacement_nzk` · `snappy_steppedtiming_nzk` · `catchlight_bevel_nzk` · `invisible_shadowcatcher_nzk` · `clean_booleancut_nzk` · `smooth_subdivision_nzk` · `seamless_texturetiling_nzk` · `stuckon_decalprojection_nzk` · `focused_lightlinking_nzk` · `layered_renderpass_nzk` · `realglass_transmission_nzk` · `nostretch_triplanarmapping_nzk` · `solid_curvetube_nzk`
+`AdsRadar_nzk` · `GlowingRimLight_nzk` · `GlossyClearCoat_nzk` · `RainbowThinFilm_nzk` · `RaisedDisplacement_nzk` · `SnappySteppedTiming_nzk` · `CatchLightBevel_nzk` · `InvisibleShadowCatcher_nzk` · `CleanBooleanCut_nzk` · `SmoothSubdivision_nzk` · `SeamlessTextureTiling_nzk` · `StuckOnDecalProjection_nzk` · `FocusedLightLinking_nzk` · `RenderPassLayers_nzk` · `RealGlassTransmission_nzk` · `NoStretchTriplanarMapping_nzk` · `SolidCurveTube_nzk`
 
 Anúncio conferido antes de gastar (`AdsRadar_nzk`) e conferência de vídeo/3D do vídeo de venda. Já publicado na área de membros da Kiwify, como novo arquivo no mesmo produto comprado: lote inteiro no Premium, Completo e Agência; recorte em Áudio/Vendas/Automação/Qualidade e em Vídeo/Motion.
 
@@ -253,15 +253,15 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 ## Atualização já entregue
 
 - O lote de atualização de 20/12/2026 já está publicado na área de membros da
-  Kiwify — incluindo `shield_loginsecurity_nzk` (login que não abre sem
-  senha) e `real_ugcperformance_nzk` (UGC realista sem clone, personagem
+  Kiwify — incluindo `LoginShield_nzk` (login que não abre sem
+  senha) e `RealisticUGC_nzk` (UGC realista sem clone, personagem
   fictício adulto, rótulo oficial). Premium, Completo e Agência receberam
   o lote inteiro; categorias e profissões, o recorte do seu pacote.
 - **Correção completa de 20/12/2026:** todas as skills desta versão
   (base, Operação/Escritório e lote de 20/12) foram corrigidas e
   re-testadas com caso bom, ruim e sutil com número, limite e
   fonte/método escritos na skill e script que reprova entrada
-  vazia/errada — nunca "passou" vazio. Prova: `nofreeze_render_nzk`
+  vazia/errada — nunca "passou" vazio. Prova: `NoFreezeRender_nzk`
   de 1/11 para 11/11 defeitos no vídeo difícil e contraste sutil de
   1,65:1 reprovado. Limite honesto: não é garantia de nunca errar; é
   critério medido, e skill que só confere declaração diz isso na cara.

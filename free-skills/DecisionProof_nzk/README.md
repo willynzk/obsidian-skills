@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v2.png" alt="ultimate_decisionproof_nzk — A inteligência artificial falou que a sua ideia vai vender. Mas alguém já pagou de verdade por ela?" width="100%">
+<img src="assets/hero-v2.png" alt="DecisionProof_nzk — A inteligência artificial falou que a sua ideia vai vender. Mas alguém já pagou de verdade por ela?" width="100%">
 
 **Free and open source · Grátis e com o código aberto · MIT · Python · No key and no account · Sem chave e sem cadastro**
 
@@ -26,7 +26,7 @@
 
 # ENGLISH VERSION
 
-# ⚫🟢 ultimate_decisionproof_nzk
+# ⚫🟢 DecisionProof_nzk
 
 ## Your artificial intelligence said that your idea will sell.
 
@@ -354,7 +354,7 @@ Because good proof spreads from person to person. Download the skill for yoursel
 
 # VERSÃO EM PORTUGUÊS
 
-# ⚫🟢 ultimate_decisionproof_nzk
+# ⚫🟢 DecisionProof_nzk
 
 ## A inteligência artificial falou que a sua ideia vai vender.
 

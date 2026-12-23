@@ -1,6 +1,6 @@
-# ⚫🟢 manyanswers_bestpick_nzk — FREE
+# ⚫🟢 ManyAnswersBestPick_nzk — FREE
 
-<img src="assets/hero-v2.png" alt="manyanswers_bestpick_nzk" width="100%">
+<img src="assets/hero-v2.png" alt="ManyAnswersBestPick_nzk" width="100%">
 
 **One question. Many AI models. One winner — with proof.**
 
@@ -48,7 +48,7 @@ Made by **Obsidian Skills / willynzk** ⚫🟢
 
 ---
 
-# ⚫🟢 manyanswers_bestpick_nzk — GRÁTIS
+# ⚫🟢 ManyAnswersBestPick_nzk — GRÁTIS
 
 **Uma pergunta. Vários modelos de IA. Uma vencedora — com prova.**
 
