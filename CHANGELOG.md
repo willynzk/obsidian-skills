@@ -4,6 +4,17 @@ Atualização pública do que mudou. Pacote padrão recebe lote mensal de
 atualizações por 12 meses; Premium tem 12 meses de atualização diária,
 primeiro, com renovação com desconto.
 
+## 2026-12-23 — lançamento Obsidian Ads
+
+- Novo pacote **Obsidian Ads**: 12 skills que conferem anúncio antes de
+  gastar (Meta, Google, TikTok, YouTube, LinkedIn, Pinterest, Mercado Ads,
+  Shopee Ads e Spotify Ads, mais rastreamento, orçamento/teste/escala e
+  política/aprovação), por **R$ 19,90 em pagamento único** na Kiwify.
+- Incluído no Completo (R$ 59,90, preço mantido — melhor custo-benefício),
+  no Premium e na Licença Agência, sem comprar de novo.
+- Site e vitrine destacam o lançamento logo na chegada, com comparação
+  direta entre só o Ads e o Completo. Nenhum outro preço mudou.
+
 ## 2026-12-23 — nomes das skills no padrão novo
 
 - Todas as skills foram renomeadas para o padrão de nome composto legível

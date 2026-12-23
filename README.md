@@ -12,6 +12,20 @@
 
 Obsidian Skills by willynzk — measured, QC-checked skills for AI agents. The site is bilingual (PT/EN); packages and prices are the same in both languages.
 
+## 🚀 Lançamento — Obsidian Ads
+
+**12 skills que conferem anúncio antes de gastar** — Meta, Google, TikTok,
+YouTube, LinkedIn, Pinterest, Mercado Ads, Shopee Ads e Spotify Ads, mais
+rastreamento, orçamento/teste/escala e política/aprovação.
+
+- **Só o Obsidian Ads: R$ 19,90**, pagamento único —
+  [Comprar só o Obsidian Ads na Kiwify](https://pay.kiwify.com.br/kaiFsev?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills)
+- **Completo: R$ 59,90** — **melhor custo-benefício**. Por apenas R$ 40 a mais, leve o Obsidian Ads e todas as outras skills incluídas no pacote Completo.
+  [Comprar o Completo na Kiwify](https://pay.kiwify.com.br/ahNhB4c?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills)
+
+Launch: Obsidian Ads only for R$ 19.90 (one-time payment), or Complete for
+R$ 59.90 including Obsidian Ads and every other skill.
+
 [![skills](https://img.shields.io/badge/skills-medidas_QC-4ade80?style=flat-square)](#skills-do-pacote-atual)
 [![categorias](https://img.shields.io/badge/categorias-6-4ade80?style=flat-square)](#pacotes)
 [![atualização](https://img.shields.io/badge/premium-atualiza%C3%A7%C3%A3o_di%C3%A1ria-4ade80?style=flat-square)](#pacotes)
@@ -194,6 +208,7 @@ Começa barato. Completa depois.
 
 | Pacote | Skills | Preço | |
 |---|---:|---:|---|
+| **Obsidian Ads (lançamento)** — anúncio conferido antes de gastar | **12 skills de anúncio** | **R$ 19,90** | [Comprar](https://pay.kiwify.com.br/kaiFsev?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Vídeo / Motion | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Site / Design | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Roteiro / Conteúdo | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
@@ -202,7 +217,7 @@ Começa barato. Completa depois.
 | Loja / E-commerce | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/r4IC9Gq?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Segurança Anti-Golpe | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/ZMb8nGI?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Conteúdo & Social | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/oCnVtYS?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
-| **Completo** — uso no próprio negócio, todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social | **todas as categorias atuais + lote de atualização já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| **Completo — melhor custo-benefício** — uso no próprio negócio, Obsidian Ads + todas as categorias incl. Operação/Escritório, Loja/E-commerce, Segurança Anti-Golpe e Conteúdo & Social. Por apenas R$ 40 a mais, leve o Obsidian Ads e todas as outras skills incluídas no pacote Completo. | **Obsidian Ads (12 skills) + todas as categorias atuais + lote de atualização já na área de membros + lote mensal por 12 meses** | **R$ 59,90** | [Comprar](https://pay.kiwify.com.br/ahNhB4c?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | **Completo Premium** — 12 meses de atualização diária, primeiro + pedido de recomendação de skill | todas as categorias atuais + lote de atualização já publicado + novas | **R$ 497** | [Comprar](https://pay.kiwify.com.br/n95OC4L?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 
 - Pagamento único. Pacote padrão recebe lote mensal de atualizações daquele pacote por 12 meses. Premium tem 12 meses de atualização diária, primeiro, de todas as categorias e com pacotes novos inclusos; diário é changelog e verificação todos os dias, com skill nova entrando quando passar no QC. Renovação do Premium com desconto ao fim dos 12 meses.
