@@ -173,9 +173,9 @@ em cada categoria e profissão .
 <details>
 <summary><strong>Lote de atualização 2026-12-23 — já publicado</strong></summary>
 
-`noBurn_metaads_nzk` · `glowing_rimlight_nzk` · `glossy_clearcoat_nzk` · `rainbow_thinfilm_nzk` · `raised_displacement_nzk` · `snappy_steppedtiming_nzk` · `catchlight_bevel_nzk` · `invisible_shadowcatcher_nzk` · `clean_booleancut_nzk` · `smooth_subdivision_nzk` · `seamless_texturetiling_nzk` · `stuckon_decalprojection_nzk` · `focused_lightlinking_nzk` · `layered_renderpass_nzk` · `realglass_transmission_nzk` · `nostretch_triplanarmapping_nzk` · `solid_curvetube_nzk`
+`AdsRadar_nzk` · `glowing_rimlight_nzk` · `glossy_clearcoat_nzk` · `rainbow_thinfilm_nzk` · `raised_displacement_nzk` · `snappy_steppedtiming_nzk` · `catchlight_bevel_nzk` · `invisible_shadowcatcher_nzk` · `clean_booleancut_nzk` · `smooth_subdivision_nzk` · `seamless_texturetiling_nzk` · `stuckon_decalprojection_nzk` · `focused_lightlinking_nzk` · `layered_renderpass_nzk` · `realglass_transmission_nzk` · `nostretch_triplanarmapping_nzk` · `solid_curvetube_nzk`
 
-Anúncio conferido antes de gastar (`noBurn_metaads_nzk`) e conferência de vídeo/3D do vídeo de venda. Já publicado na área de membros da Kiwify, como novo arquivo no mesmo produto comprado: lote inteiro no Premium, Completo e Agência; recorte em Áudio/Vendas/Automação/Qualidade e em Vídeo/Motion.
+Anúncio conferido antes de gastar (`AdsRadar_nzk`) e conferência de vídeo/3D do vídeo de venda. Já publicado na área de membros da Kiwify, como novo arquivo no mesmo produto comprado: lote inteiro no Premium, Completo e Agência; recorte em Áudio/Vendas/Automação/Qualidade e em Vídeo/Motion.
 
 </details>
 
