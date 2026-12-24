@@ -211,6 +211,7 @@ Começa barato. Completa depois.
 | **Obsidian Ads (lançamento)** — anúncio conferido antes de gastar | **12 skills de anúncio** | **R$ 19,90** | [Comprar](https://pay.kiwify.com.br/kaiFsev?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Obsidian Motion | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/dAdUZEv?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Obsidian Web Design | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/siM3bMs?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
+| Obsidian WebAccess | 12 skills de acessibilidade de componentes; conferem evidências declaradas, não certificam | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/L0RC8Ry?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Obsidian Roteiro | skills atuais + lote de atualização já publicado | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/i9z4OCC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Obsidian Áudio, Vendas & Automação | skills atuais + lote de atualização já publicado | R$ 19,90 | [Comprar](https://pay.kiwify.com.br/bbEtooC?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
 | Obsidian Escritório | skills atuais | R$ 29,90 | [Comprar](https://pay.kiwify.com.br/qczijOd?utm_source=github&utm_medium=organic&utm_campaign=obsidian_skills) |
@@ -298,3 +299,20 @@ com número, delegue a rotina e só então entregue o problema inteiro. A skill
 Deixa uma ⭐. É o sinal que faz a próxima skill nascer.
 
 `> building_`
+
+## Obsidian WebAccess — 12 skills
+
+- `ModalFocus_nzk`: Foco em janelas modais.
+- `TabPanelSync_nzk`: Abas e painéis acessíveis.
+- `AccordionState_nzk`: FAQs expansíveis.
+- `CarouselPause_nzk`: Carrosséis com controle de pausa.
+- `ActionMenu_nzk`: Menus navegáveis por teclado.
+- `ExactSlider_nzk`: Controles deslizantes precisos.
+- `StableSwitch_nzk`: Alternadores de estado acessíveis.
+- `BreadcrumbTrail_nzk`: Navegação hierárquica.
+- `LandmarkMap_nzk`: Estrutura semântica de página.
+- `TooltipAccess_nzk`: Dicas de interface acessíveis.
+- `ToolbarKeys_nzk`: Teclado em barras de ferramentas.
+- `NonBlockingAlert_nzk`: Alertas sem interromper navegação.
+
+Pagamento único de R$ 29,90. Arquivo publicado na área de membros da Kiwify; lote mensal de atualizações por 12 meses. Não é certificação de acessibilidade.
